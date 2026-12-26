@@ -1,3 +1,5 @@
+**简体中文** · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md)
+
 # CapsWriter-Offline 中文化增强版（Ctrl+空格 切换录音）
 
 > 基于 [HaujetZhao/CapsWriter-Offline](https://github.com/HaujetZhao/CapsWriter-Offline) **v2.6** 的客户端源码补丁 + Windows 守护/自启动脚本。
