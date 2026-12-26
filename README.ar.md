@@ -1,0 +1,38 @@
+[简体中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Nigerian Pidgin](README.pcm.md) · **مصرى** · [मराठी](README.mr.md) · [Tiếng Việt](README.vi.md) · [తెలుగు](README.te.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [Türkçe](README.tr.md) · [لہندا پنجابی](README.pa.md) · [தமிழ்](README.ta.md) · [粵語](README.yue.md) · [吳語](README.wuu.md) · [فارسی (ایران)](README.fa.md) · [ไทย](README.th.md) · [ગુજરાતી](README.gu.md) · [ಕನ್ನಡ](README.kn.md)
+
+# CapsWriter-Offline النسخة الصينية المُحسّنة (تبديل Ctrl+Space)
+
+تصحيح لكود العميل plus سكربتات المراقبة والتشغيل التلقائي لويندوز لـ HaujetZhao/CapsWriter-Offline v2.6. يستبدل الضغط المطوّل على CapsLock للتحدث بتبديل Ctrl+Space، ويعالج فشل إعادة التشغيل ونوافذ الطرفية وغياب التنبيهات والعمليات غير المستعادة.
+
+## المميزات الرئيسية
+
+- تبديل Ctrl+Space بمطابقة حقيقية للمفتاح المعدّل+المفتاح؛ إبقاء المفتاح مضغوطاً لا يُلغي، والمسافة العادية لا تتأثر
+- تنبيهات صوتية للبدء/الإيقاف مُولّدة داخل الكود (بلا ملفات أصول)؛ لا يُدرج صمت يحوي علامات ترقيم فقط
+- المحرك الافتراضي تحوّل إلى SenseVoice (أسرع وأدق على CPU مع ترقيم مدمج)؛ النماذج والبروتوكول لم يتغيرا
+- المراقب يفحص كل 4 s: سلامة شجرة العمليات، BrokenPipe، المنفذ 6016، حالة الاتصال، ويعيد تشغيل الجزء الفاشل
+- العمليات الفرعية تُطلق بـ CREATE_NO_WINDOW (بلا نوافذ طرفية سوداء)؛ تشغيل VBS مخفي وبدء تلقائي اختياري عند الإقلاع
+
+## البدء السريع
+
+مُنصَح به: حمّل [الحزمة الكاملة مع النموذج، 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip)، فكّها خارج محرك النظام وشغّل `启动语音输入.bat`.
+اضغط **Ctrl+Space** في أي حقل إدخال لبدء التسجيل، ثم اضغط مجدداً لإدراج النص.
+التصحيح اليدوي: فكّ client.zip / server.zip الرسميين v2.6 ونموذج SenseVoice، نفّذ `git apply patch.diff` في الجذر (أو انسخ `overlay/`)، ثم انسخ `scripts/` إلى جذر التثبيت.
+مسار النموذج: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+
+## متطلبات النظام
+
+ويندوز مع عميل/خادم v2.6 الرسميين ونموذج SenseVoice-Small-ONNX (~414 MB، يُحمّل من إصدارات المصدر ولا يُضمّن هنا).
+
+## ملاحظات
+
+- النماذج والملفات التنفيذية غير موجودة في هذا المستودع — فقط تصحيحات المصدر والسكربتات (عشرات KB).
+- ترقيات المصدر تستبدل تعديلات overlay وتتطلب إعادة التصحيح؛ Ctrl+Space محجوز، غيّره في اختصارات `config_client.py` (مثل F9، Alt+Q).
+
+## الترخيص والحقوق
+
+المصدر HaujetZhao/CapsWriter-Offline خاضع لـ MIT؛ التصحيحات والسكربتات هنا MIT أيضاً — راجع README.md.
+
+---
+
+للتفاصيل الكاملة واللقطات والملاحظات التقنية، راجع [التوثيق الصيني الكامل](README.md)
+

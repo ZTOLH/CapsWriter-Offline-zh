@@ -1,0 +1,38 @@
+[简体中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Nigerian Pidgin](README.pcm.md) · [مصرى](README.ar.md) · **मराठी** · [Tiếng Việt](README.vi.md) · [తెలుగు](README.te.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [Türkçe](README.tr.md) · [لہندا پنجابی](README.pa.md) · [தமிழ்](README.ta.md) · [粵語](README.yue.md) · [吳語](README.wuu.md) · [فارسی (ایران)](README.fa.md) · [ไทย](README.th.md) · [ગુજરાતી](README.gu.md) · [ಕನ್ನಡ](README.kn.md)
+
+# CapsWriter-Offline चीनी सुधारित आवृत्ती (Ctrl+Space टॉगल)
+
+HaujetZhao/CapsWriter-Offline v2.6 साठी क्लायंट स्रोत पॅच व Windows सुपरव्हायझर/ऑटोस्टार्ट स्क्रिप्ट. CapsLock दाबून बोलण्याऐवजी Ctrl+Space टॉगल आणते आणि रीस्टार्ट अपयश, कन्सोल विंडो, संकेत नसणे व न भरलेल्या प्रक्रिया सुधारते.
+
+## मुख्य वैशिष्ट्ये
+
+- खऱ्या मॉडिफायर+की जुळणीसह Ctrl+Space दाबून टॉगल; की दाबून ठेवल्यास रद्द होत नाही आणि साधा Space प्रभावित होत नाही
+- कोडमध्ये तयार केलेले स्टार्ट/स्टॉप ऑडिओ संकेत (अॅसेटची गरज नाही); फक्त विरामचिन्हे असलेली शांतता घातली जात नाही
+- डिफॉल्ट इंजन SenseVoice वर बदलले (CPU वर वेगवान व अचूक, अंतर्निहित विरामचिन्हे); मॉडेल व प्रोटोकॉल अपरिवर्तित
+- सुपरव्हायझर दर 4 s नी तपासतो: प्रक्रिया-वृक्ष आरोग्य, BrokenPipe, पोर्ट 6016, कनेक्शन स्थिती, व अपयशी भाग पुन्हा सुरू करतो
+- मुलांच्या प्रक्रिया CREATE_NO_WINDOW ने सुरू होतात (काळी कन्सोल विंडो नाही); लपवलेला VBS स्टार्टअप व ऐच्छिक बूट ऑटोस्टार्ट
+
+## झटपट सुरुवात
+
+शिफारस: [मॉडेलसह पूर्ण बंडल, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip) डाउनलोड करा, सिस्टम ड्राइव्हबाहेर काढा व `启动语音输入.bat` चालवा.
+कोणत्याही इनपुट फील्डमध्ये **Ctrl+Space** दाबून रेकॉर्डिंग सुरू करा, मजकूर घालण्यासाठी पुन्हा दाबा.
+मॅन्युअल पॅच: अधिकृत v2.6 client.zip / server.zip व SenseVoice मॉडेल काढा, रूटमध्ये `git apply patch.diff` चालवा (किंवा `overlay/` कॉपी करा), मग `scripts/` इन्स्टॉल रूटमध्ये कॉपी करा.
+मॉडेल मार्ग: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+
+## सिस्टम आवश्यकता
+
+Windows, अधिकृत v2.6 client/server व SenseVoice-Small-ONNX मॉडेल (~414 MB, अपस्ट्रीम रिलीजमधून डाउनलोड, येथे समाविष्ट नाही).
+
+## टिपा
+
+- या रेपोमध्ये मॉडेल व एक्झिक्युटेबल नाहीत — फक्त स्रोत पॅच व स्क्रिप्ट (काही दशक KB).
+- अपस्ट्रीम अपग्रेड overlay बदल पुनर्लिखितात व पुन्हा पॅच करावे लागते; Ctrl+Space राखीव आहे, `config_client.py` शॉर्टकटमध्ये बदला (उदा. F9, Alt+Q).
+
+## परवाना व श्रेय
+
+अपस्ट्रीम HaujetZhao/CapsWriter-Offline MIT आहे; येथील पॅच व स्क्रिप्टही MIT — पहा README.md.
+
+---
+
+संपूर्ण तपशील, स्क्रीनशॉट आणि तांत्रिक माहितीसाठी पहा [संपूर्ण चीनी दस्तऐवज](README.md)
+

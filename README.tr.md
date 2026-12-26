@@ -1,0 +1,38 @@
+[简体中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Nigerian Pidgin](README.pcm.md) · [مصرى](README.ar.md) · [मराठी](README.mr.md) · [Tiếng Việt](README.vi.md) · [తెలుగు](README.te.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · **Türkçe** · [لہندا پنجابی](README.pa.md) · [தமிழ்](README.ta.md) · [粵語](README.yue.md) · [吳語](README.wuu.md) · [فارسی (ایران)](README.fa.md) · [ไทย](README.th.md) · [ગુજરાતી](README.gu.md) · [ಕನ್ನಡ](README.kn.md)
+
+# CapsWriter-Offline Çin Geliştirilmiş Sürümü (Ctrl+Space geçişi)
+
+HaujetZhao/CapsWriter-Offline v2.6 için istemci kaynak yaması ve Windows gözetmen/otomatik başlatma betikleri. CapsLock basılı tutarak konuşma yerine Ctrl+Space geçişi getirir; yeniden başlatma hatası, konsol pencereleri, eksik ipuçları ve kurtarılmamış süreçleri düzeltir.
+
+## Ana Özellikler
+
+- Gerçek modifier+tuş eşleştirmesiyle Ctrl+Space'a basarak geçiş; tuşu basılı tutmak iptal etmez ve düz Space etkilenmez
+- Kod içinde üretilen başlangıç/durum ses ipuçları (varlık dosyası gerekmez); yalnızca noktalama içeren sessizlik eklenmez
+- Varsayılan motor SenseVoice'a geçirildi (CPU'da daha hızlı ve doğru, yerleşik noktalama); model ve protokol değişmedi
+- Gözetmen her 4 s'de kontrol eder: süreç ağacı sağlığı, BrokenPipe, 6016 portu, bağlantı durumu ve arızalı parçayı yeniden başlatır
+- Alt süreçler CREATE_NO_WINDOW ile başlatılır (siyah konsol penceresi yok); gizli VBS başlangıcı ve isteğe bağlı açılışta otomatik başlatma
+
+## Hızlı Başlangıç
+
+Önerilen: [modelle tam paket, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip) indirin, sistem sürücüsünün dışına çıkarın ve `启动语音输入.bat` dosyasını çalıştırın.
+Herhangi bir giriş alanında **Ctrl+Space**'a basarak kaydı başlatın, metni eklemek için tekrar basın.
+Elle yama: resmi v2.6 client.zip / server.zip ve SenseVoice modelini çıkarın, kök dizinde `git apply patch.diff` çalıştırın (veya `overlay/` kopyalayın), ardından `scripts/` klasörünü kurulum köküne kopyalayın.
+Model yolu: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+
+## Sistem Gereksinimleri
+
+Resmi v2.6 istemci/sunucu ve SenseVoice-Small-ONNX modeli (~414 MB, üst sürümlerden indirilir, burada dahil değil) ile Windows.
+
+## Notlar
+
+- Bu depoda model ve çalıştırılabilir dosyalar yoktur — yalnızca kaynak yamaları ve betikler (birkaç on KB).
+- Üst sürüm yükseltmeleri overlay değişikliklerinin üzerine yazar ve yeniden yama gerektirir; Ctrl+Space ayrılmıştır, `config_client.py` kısayollarında değiştirin (ör. F9, Alt+Q).
+
+## Lisans ve Katkılar
+
+Üst proje HaujetZhao/CapsWriter-Offline MIT'dir; buradaki yamalar ve betikler de MIT'dir — bkz. README.md.
+
+---
+
+Tüm ayrıntılar, ekran görüntüleri ve teknik notlar için bkz. [Tam Çince Belgeler](README.md)
+
