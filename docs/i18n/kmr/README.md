@@ -2,35 +2,35 @@
 
 # CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle)
 
-Patch source Client plus Windows supervisor/autostart scripts for HaujetZhao/CapsWriter-Offline v2.6. Li şûna hold-CapsLock-to-talk bi Ctrl+Space toggle, û têkçûnên jinûve destpêkirin, pencereyên konsolê, nîşanên winda û pêvajoyên nehatine vegerandin.
+Koda clientê bê zêr + scriptên Windows supervisor/autostart ji HaujetZhao/CapsWriter-Offline v2.6. Dîjî ya bêzêr bêzêr bêzêr bêzêr bêzêr bêzêr.
 
 ## Taybetî
 
-- Ctrl + Space-Press-to-toggle with real modifier+key matching; girtina key nayê betal kirin, û space plain bê bandor e
-- Destpêk / rawestandinên dengî yên ku di kodê de hatine çêkirin (ne hewce ne ku pêdivî ye); bêdengiyê tenê-bi tenê nayê danîn
-- Motora pêşniyarkirî veguherî SenseVoice (bi leztir û rastir li ser CPU, bi navxweyî ya xwerû); modelan û protokolê bê bandor
-- Supervisor kontrol her 4 s: process tree health, BrokenPipe, port 6016, rewşa girêdana, û ji nû ve dest bi beşa têkçûyî
-- Zarokên bi CREATE_NO_WINDOW (bi pencereyên konsolê reş ne); destpêkirina VBS veşartî û destpêkirina otomatîk a boot optional
+- Press-to-toggle di Ctrl+Space, wek real modifier+key; bêzêr bêzêr bêzêr bêzêr bêzêr bêzêr.
+- Dîjî di koda bêzêr, bêzêr bêzêr bêzêr bêzêr bêzêr bêzêr.
+- Engine-ya defaul bêzêr bêzêr bêzêr bêzêr bêzêr bêzêr.
+- Sûpîzor bê 4 s di wekî: hêlê çêkirinê di pêşkeşanê, BrokenPipe, port 6016, vê hêlê di wê zêrî, û dîjîn di vê hêlê bêzêrî
+- Dîjînên bê 100% di CREATE_NO_WINDOW (bê konsolê di wê pêşkeşanê); vê hêlê bêzêrî û dîjînên bêzêrî di wê pêşkeşanê
 
 ## Destpêkirina Zû
 
-Pêşniyar: download the [full bundle with model, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), derxînin ji derveyî drive sîstema û run `启动语音输入.bat`.
-Press **Ctrl+Space** di her warê input ji bo destpêkirina tomarkirinê, paşê dîsa bişkoka to insert text.
-Patch manual: derxînin fermî v2.6 client.zip / server.zip û modela SenseVoice, `git apply patch.diff` di root de birêve bibin (an kopiyaya `overlay/`), paşê `scripts/` li root saz bikin.
-Rêya modelê: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+Dîjîn: [bê 100% di wê hêlê, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), bê 100% di wekî di wê hêlê û bê 100% di wekî `启动语音输入.bat`.
+Bê 100% di wekî **Ctrl+Space** di hêlê bê 100% û bê 100% di wekî bê 100% di wekî bê 100% di wekî bê 100%.
+Dîjîn bê 100%: bê 100% di v2.6 client.zip / server.zip û modelê di SenseVoice, bê 100% di wê hêlê (bê 100% di wê hêlê û bê 100% di wê hêlê), bê 100% di wê hêlê `git apply patch.diff`, bê 100% di wê hêlê `overlay/`, bê 100% di wê hêlê `scripts/`.
+Dîjînê di model: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Pêdiviyên
 
-Windows bi fermî v2.6 muwekîl / server plus modela SenseVoice-Small-ONNX (~ 414 MB, ji weşanên upstream daxistin, li vir ne).
+Windows bê 100% di v2.6 client/server + modelê di SenseVoice-Small-ONNX (~414 MB, di wekî hêlê di wê hêlê, bê 100% di wê hêlê).
 
 ## Notên
 
-- Model û executables ne di vê repo ⁇ tenê source patches û script (yek çend dehan KB) in.
-- Upstream upgrades overwrite guhertinên overlay û pêwîstî bi re-patching; Ctrl + Space hatiye terxan kirin, ew li shortcuts `config_client.py` remap (wek F9, Alt + Q).
+- Dîjînên û dîjînên bê 100% di wê hêlê — bê 100% di wê hêlê (bê 100% di wê hêlê, bê 100% di wê hêlê).
+- Hêlên di wekî hêlê bê 100% di wê hêlê û bê 100% di wê hêlê; Ctrl+Space bê 100% di wê hêlê, bê 100% di wê hêlê di `config_client.py` (mînî: F9, Alt+Q).
 
 ## License & Credits
 
-Upstream HaujetZhao / CapsWriter-Offline MIT e; patch û nivîsên li vir jî MIT in ⁇ bibînin README.md.
+Hêlên di wekî HaujetZhao/CapsWriter-Offline di MIT; dîjînên û hêlên bê 100% di wê hêlê di MIT — bê 100% di wekî README.md.
 
 ---
 
