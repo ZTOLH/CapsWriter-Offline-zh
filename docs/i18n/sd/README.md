@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# CapsWriter-Offline چيني وڌايو نسخو (Ctrl + اسپيس toggle)
+# CapsWriter-Offline چيني بهتر ٿيل ايڊيشن (Ctrl+اسپيس ٽوگل)
 
-ڪلائنٽ ذريعو پيچ پلس ونڊوز سپروائيزر / خودڪار شروع اسڪرپٽس لاء HaujetZhao/CapsWriter-Offline v2.6. هڪ Ctrl + اسپيس toggle سان hold-CapsLock-to-talk کي تبديل ڪري ٿو، ۽ ٻيهر شروع ڪرڻ جي ناڪاميون، ڪنسول ونڊوز، غائب اشارن ۽ غير بحال عملن کي درست ڪري ٿو.
+HaujetZhao/CapsWriter-Offline v2.6 لاءِ ڪلائنٽ سورس پيچ پلس ونڊوز سپروائيزر / آٽو اسٽارٽ اسڪرپٽ. Ctrl+Space ٽوگل سان hold-CapsLock-to-talk کي تبديل ڪري ٿو ، ۽ ناڪاميءَ کي بحال ڪري ٿو ، ڪنسول ونڊوز ، غائب اشارو ۽ غير بحال ٿيل عمل.
 
 ## خاصيتون
 
-- Ctrl + اسپيس پريس-to-toggle حقيقي modifier + ڪنجي سان ملائڻ؛ ڪلي کي هٽائڻ نه ٿو منسوخ ڪري، ۽ صاف Space متاثر نه آهي
-- ڪوڊ ۾ پيدا ٿيل مصنوعي شروع / اسٽاپ آڊيو اشارا (ڪابه اثاثو جي ضرورت ناهي) ؛ صرف پوائنٽونشن خاموشي داخل نه ڪئي وئي آهي
-- ڊفالٽ انجڻ SenseVoice تي تبديل ٿيو (سي پي يو تي تيز ۽ وڌيڪ صحيح ، اندروني پوائنٽونشن) ؛ ماڊل ۽ پروٽوڪول غير محفوظ
-- سپروائيزر هر 4 سيڪنڊن ۾ چيڪ ڪري ٿو: پروسيس وڻ جي صحت ، BrokenPipe ، پورٽ 6016 ، ڪنيڪشن جي حالت ، ۽ ناڪام حصو ٻيهر شروع ڪيو
-- ٻارن کي CREATE_NO_WINDOW سان شروع ڪيو ويو (ڪنهن به ڪارو ڪنسول ونڊوز نه آهي) ؛ پوشيده VBS اسٽارٽ ۽ اختياري بوٽ خودڪار شروعات
+- Ctrl+Space پريس-to-toggle with real modifier+key matching؛ ڪيڊ کي رکندي منسوخ نه ڪيو ويندو آهي، ۽ سادي اسپيس متاثر نه ٿيندي آهي
+- ڪوڊ ۾ ٺاهيل آڊيو شروع / اسٽاپ اشارا (ڪابه اثاثن جي ضرورت ناهي) ؛ صرف نشاندهي وارو خاموشي داخل نه ڪئي وئي آهي
+- ڊفالٽ انجڻ SenseVoice ڏانهن تبديل ڪيو ويو (سي پي يو تي وڌيڪ تيز ۽ وڌيڪ صحيح ، بلٽ ان پوائنٽيشن) ؛ ماڊل ۽ پروٽوڪول اڻ ڇڪيل
+- سپروائيزر هر 4 s: عمل وڻ جي صحت، BrokenPipe، پورٽ 6016، سلسلو رياست چيڪ ۽ ناڪام حصو restarts
+- CREATE_NO_WINDOW سان شروع ٿيل ٻار (ڪوبه ڪارو ڪنول ونڊوز) ؛ لڪيل وي بي ايس جي شروعات ۽ اختياري بوٽ آٽو اسٽارٽ
 
 ## جلدي شروع
 
-سفارش ڪئي وئي: [مڊل سان مڪمل بيلٽ، 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip) ، سسٽم ڊرائيو کان ٻاهر ڪڍو ۽ `启动语音输入.bat` هلائي.
-رڪارڊنگ شروع ڪرڻ لاءِ **Ctrl + Space** کي ڪنهن به انٽ فيلڊ ۾ دٻايو ، پوءِ متن داخل ڪرڻ لاءِ ٻيهر دٻايو.
-دستي پيچ: سرڪاري v2.6 client.zip / server.zip ۽ SenseVoice ماڊل کي ڪڍو، `git apply patch.diff` کي روٽ ۾ هلائي (يا `overlay/` نقل ڪريو) ، پوءِ `scripts/` کي انسٽال روٽ تي ڪاپي ڪريو.
-ماڊل رستو: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+تجويز ڪيل: ڊائون لوڊ ڪريو [مڪمل بنڈل سان ماڊل، 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip) ، سسٽم ڊرائيو کان ٻاهر ڪڍو ۽ `启动语音输入.bat` هلائي.
+رڪارڊنگ شروع ڪرڻ لاءِ ڪنهن به انپٽ فيلڊ ۾ **Ctrl+Space** کي دٻايو، پوءِ متن داخل ڪرڻ لاءِ ٻيهر دٻايو.
+دستي پيچ: رسمي v2.6 client.zip / server.zip ۽ SenseVoice ماڊل کي ڪ extractو ، `git apply patch.diff` روٽ ۾ هلايو (يا `overlay/` نقل ڪريو) ، پوءِ `scripts/` انسٽال ڪرڻ واري روٽ تي نقل ڪريو.
+ماڊل جو رستو: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## ضرورتون
 
-ونڊوز سرڪاري v2.6 ڪلائنٽ / سرور سان گڏوگڏ SenseVoice-Small-ONNX ماڊل (~ 414 MB ، اپ اسٽريم رليز مان ڊائون لوڊ ٿيل ، هتي شامل نه آهن).
+ونڊوز سرڪاري v2.6 ڪلائنٽ / سرور سان گڏ SenseVoice-Small-ONNX ماڊل (~ 414 ايم بي ، اپ اسٽريم رليز مان ڊائون لوڊ ڪيو ويو ، هتي شامل نه آهي).
 
 ## نوٽ
 
-- ماڊل ۽ executables هن repo ۾ نه آهن ⁇ صرف ذريعو patches ۽ scripts (ڪجهه درجن KB).
-- مٿي اپڊيٽ overwrite overlay تبديليون ۽ وري-patching جي ضرورت آهي؛ Ctrl + اسپيس محفوظ آهي، `config_client.py` shortcuts ۾ ان کي ٻيهر mapping (مثال طور F9، Alt + Q).
+- ماڊل ۽ ايگزيڪيوٽبل هن ريپو ۾ نه آهن ⁇ صرف سورس پيچز ۽ اسڪرپٽ (ڪجهه درجن KB).
+- اپ اسٽريم اپ گريڊ اوور لائي تبديلين کي ختم ڪري ٿو ۽ ٻيهر پيچ ڪرڻ جي ضرورت آهي. Ctrl+Space محفوظ آهي ، ان کي `config_client.py` شارٽ ڪٽس ۾ ريمپ ڪريو (مثال طور F9 ، Alt+Q).
 
 ## لائسنس ۽ ڪريڊٽ
 
-مٿي وهڪرو HaujetZhao / CapsWriter-Offline MIT آهي؛ هتي پيچ ۽ اسڪرپٽ پڻ MIT آهن ⁇ ڏسو README.md.
+Upstream HaujetZhao/CapsWriter-Offline MIT آهي؛ هتي پيچ ۽ اسڪرپٽ پڻ MIT آهن ⁇ README.md ڏسو.
 
 ---
 
