@@ -2,35 +2,35 @@
 
 # CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle)
 
-Ezi-emele ya client, ezi-emele ya Windows supervisor/autostart na script na HaujetZhao/CapsWriter-Offline v2.6. Ezi-emele na ebe ozi ezi-emele na Ctrl+Space, na ebe ozi ebe ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele na ebe ozi ezi-emele
+Onye ahịa isi iyi patch plus Windows onye nlekọta / autostart scripts maka HaujetZhao/CapsWriter-Offline v2.6. Na-anọchi anya jide-CapsLock-to-talk na Ctrl+Space toggle, ma dozie ịmalitegharịa ọdịda, windo console, akara ngosi efu na usoro ndị a na-enwetaghị.
 
 ## Ihe Ndị Dị Mkpa
 
-- Ctrl+Space ịgbe ọrị na ịgbe ọrị, ọrị ọrị na ọrị ọrị, ọrị ọrị na ọrị ọrị, ọrị ọrị na ọrị ọrị
-- Ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-eme na-eme ebe ezi ezi na-
-- Eze ebe o wa SenseVoice (ebe ebe na ebe na CPU, ebe ebe na ebe na ebe) na ebe ebe na ebe na ebe
-- Eze na 4 s, ebele na process tree, BrokenPipe, port 6016, ezi ebele na connection state, na ebele na ebele na ebele
-- Ebele na CREATE_NO_WINDOW (ebele na console window); ebele na VBS ebele na ebele, na ebele na boot ebele na ebele
+- Ctrl+Space press-to-toggle with real modifier+key matching; ijide igodo anaghị akagbu, na oghere nkịtị adịghị emetụta
+- Synthesized mmalite / kwụsị audio cues eme na koodu (ọ dịghị mkpa akụ); akara edemede-na-agbachi nkịtị na-adịghị tinye
+- Njikwa ndabara gbanwere na SenseVoice (ngwa ngwa na nke ziri ezi na CPU, akara edemede wuru n'ime); ụdị na protocol adịghị emetụ
+- Onye nlekọta na-enyocha kwa 4 s: usoro osisi ahụike, BrokenPipe, ọdụ ụgbọ mmiri 6016, njikọ njikọ, ma malitegharịa akụkụ ahụ mebiri emebi
+- Ụmụaka malitere na CREATE_NO_WINDOW (enweghị windo ojii console); zoro ezo VBS mmalite na nhọrọ buut autostart
 
 ## Malite Ngwa ngwa
 
-Oma: ebele na [full bundle with model, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), ebele na ebele na ebele na system drive na ebele na `启动语音输入.bat`.
-Ebele na **Ctrl+Space** na ebele na input field na ebele na ebele, na ebele na ebele na ebele na text.
-Ebele na patch: ebele na official v2.6 client.zip / server.zip na SenseVoice model, ebele na `git apply patch.diff` na root (na ebele na copy `overlay/`), na ebele na `scripts/` na install root.
-Model path: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+Na-atụ aro: budata [ngwugwu zuru ezu na ihe nlereanya, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), wepụ n'èzí usoro mbanye ma gbaa `启动语音输入.bat`.
+Pịa **Ctrl+Space** na mpaghara ntinye ọ bụla iji malite ndekọ, wee pịa ọzọ iji tinye ederede.
+Ntuziaka ntuziaka: wepụ onye ọrụ v2.6 client.zip / server.zip na ụdị SenseVoice, na-agba ọsọ `git apply patch.diff` na mgbọrọgwụ (ma ọ bụ detuo `overlay/`), wee depụtaghachi `scripts/` n'ime mgbọrọgwụ wụnye.
+Ụzọ nlereanya: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Ihe Ndị A Chọrọ
 
-Windows na official v2.6 client/server na SenseVoice-Small-ONNX model (~414 MB, ebele na upstream releases, ebele na ebele na ebele).
+Windows na onye ọrụ v2.6 ahịa / ihe nkesa tinyere SenseVoice-Small-ONNX nlereanya (~ 414 MB, ebudatara site na mbipụta elu, etinyeghị ebe a).
 
 ## Ihe odide
 
-- Model na executable ebele na ebele na ebele — ebele na source patch na script (ebele na ebele na KB).
-- Upstream upgrades ebele na ebele na overlay change na ebele na re-patch; Ctrl+Space ebele na ebele, ebele na remap na `config_client.py` shortcuts (e.g. F9, Alt+Q).
+- Ụdị na ndị a na-agba ọsọ adịghị n'ime ụlọ ahịa a ⁇ naanị isi iyi patches na scripts (ọtụtụ iri na abuo KB).
+- Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space bụ ihe echekwara, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Akwụkwọ ikike & Ebe E Si Nweta
 
-Upstream HaujetZhao/CapsWriter-Offline ebele na MIT; patch na script ebele na ebele ebele na MIT — ebele na README.md.
+Upstream HaujetZhao/CapsWriter-Offline bụ MIT; patches na scripts ebe a bụkwa MIT ⁇ lee README.md.
 
 ---
 

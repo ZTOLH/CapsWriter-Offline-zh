@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# CapsWriter-Offline རྒྱ་ཡིག་གི་ཨང་ཆེའི་ཨེབ་ཐག་ (Ctrl+Space toggle)
+# CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle) རྒྱ་ཡིག་གི་ཡར་རྒྱས་ཐོན་པའི་དཔེ་དེབ་ཞིག
 
-Client source patch plus Windows supervisor/autostart scripts for HaujetZhao/CapsWriter-Offline v2.6 ཕྱིར་འབུད་བྱེད། Ctrl+Space བསྒྱུར་བཅོས་བྱེད་སྒོ་ཞིག་བརྒྱུད་ནས་ hold-CapsLock-to-talk བསྒྱུར་ཞིང་། སླར་ཡང་འགོ་འཛུགས་མ་ཐུབ་པ། console windows, missing cues དང་ recovery མ་བྱས་པའི་ལས་རིམ་རྣམས་སེལ་འཐུ་བྱེད།
+HaujetZhao/CapsWriter-Offline v2.6 ཡི་ཆེད་དུ་གློག་ཀླད་འཛིན་སྐྱོང་དང་གློ་བུར་འབྱེད་རྩོམ་ཡིག་གི་ཁ་ཕྱེམས། Ctrl+Space མཉམ་སྦྲེལ་གྱིས་ hold-CapsLock-to-talk ཀྱི་ཚབ་བྱས་པ་དང་། སླར་ཡང་འབྱེད་མ་ཐུབ་པའི་དཀའ་ངལ་དང་། console སྒེའུ་ཁུང་། འཚང་བའི་བརྡ་བྱང་། བསྐྱར་གསོ་མ་བྱས་པའི་བྱ་རིམ་རྣམས་ལེགས་བཅོས་བྱས།
 
 ## ཁྱད་ཆོས་
 
-- Ctrl+Space བཟོས་སྒྱུར་དངོས་པོའི་ལྡེ་མིག་དང་འབྲེལ་བའི་ཐིག་ལེ་མཉམ་འཇོག་བྱེད། སྒྱུ་མ་བཟུང་ནས་ཕྱིར་འབུད་བྱེད་མི་ཐུབ།
-- སྣ་ཚོགས། གློག་ཀླད་འགོ་འཇུག་/མཚམས་འཇོག་བརྡ་སྟོན་ (code) ནང་བཀོད་པ། (མ་དགོས་པའི་རྒྱུ་དངོས་མིན།)
-- Default engine switched to SenseVoice (CPU སྟེང་མྱུར་བ་དང་གཏན་འབེབས་ལེགས་པ་དང་། ནང་འཁོད་གི་དུས་རྟགས་བཀོད་) མདོར་དང་ཡིག་ཆའི་རྣམ་གཞག་ལ་གནོད་སྐྱོན་མེད།
-- བལྟ་རྟོག་པ་ཡིས་རང་བཞི་ལ་ཐེངས་གཅིག་ཏུ་བརྟག་དཔྱད་བྱེད། བྱ་རིམ་ཤིང་གི་སྨན་སྦྱོར། BrokenPipe, port 6016, connection state དང་ fail part སླར་ཡང་འབྱེད་དགོས།
-- CREATE_NO_WINDOW (ཀོང་སོལ་དཀར་མོའི་སྒེ་ཁུང་མེད་) གྱི་སྒོ་ནས་ཕྲུ་གུ་གློག་བརྙན་གཏོང་། VBS འགོ་བཙུགས་བྱེད་སྦས་པ། རང་བཞིན་གྱིས་ boot start གདམ་ཁ་རྐྱབས།
+- Ctrl+Space བཏུབ་ནས་ལྡེ་སྒྲོམ་འདེམས་དགོས།
+- སྒྲ་ལམ་གྱི་འགོ་འཛུགས་དང་མཚམས་འཇོག་བྱ་རྒྱུའི་བརྡ་རྟགས་དེ་ཡིག་འབྲུ་ནང་བཀོད་ཡོད། (དངོས་རིགས་དགོས་མཁོ་མེད།) ཆད་མཚམས་གཅིག་པུའི་ཁ་དོག་ནི་བཙུགས་མི་ཆོག
+- སྔོན་སྒྲིག་འཕྲུལ་ཆས་ SenseVoice ལ་སྒྱུར་བ། (མྱུར་བ་དང་ངེས་ཅན་ CPU དང་ནང་འཇུག་ཅན་གྱི་ཡིག་དོན།) འདྲ་དཔེ་དང་ལམ་ལུགས་ལ་གནོད་སྐྱོན་མ་ཐེབས་པ།
+- བལྟ་རྟོག་པས་ 4s ཚང་མ་བརྟག་དཔྱད་བྱེད། བྱ་རིམ་གྱི་ཤིང་སྡོང་གི་གནས་སྟངས་དང་། BrokenPipe, port 6016, connection state, and restarts the failed part
+- བྱིས་པ་ཚོས་ CREATE_NO_WINDOW (ཀན་སོལ་སྒེའུ་ཁུང་ནག་པོ་མེད་) དང་མཉམ་དུ་འགོ་བརྩམས་པ། VBS འགོ་བཙུགས་དུས་སྦས་ཏེ་གདམ་ཁ་ཅན་གྱི་འགོ་བཟུང་རང་སྒྲིག་འགོ་བཙུགས་
 
 ## མྱུར་དུ་འགོ་འཛུགས་
 
-གྲོས་ཐག་ཆོད་པ། [དཔེ་སྒྲོམ་ཆ་ཚང་ཨང་གྲངས་ 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip]ལེན་པ། སྣུམ་འཁོར་གྱི་དྲ་ལམ་ལས་ཕྱི་རུ་བཏོན་ཏེ་ `启动语音输入.bat` བརྩོན་དགོས།
-སྒྲིག་འཇུག་བྱས་ཚད། ཐེངས་བཅུ་གཉིས་པ། མདུན་ངོས། > གསར་རྩོམ། > ནང་དོན་དངོས།
-ལག་ལེན་པ་: v2.6 client.zip / server.zip དང་ SenseVoice མདོར་བསྡུས་བཏོན་ནས་ root ནང་ `git apply patch.diff` བརྩོན་ (ཡང་ན་ `overlay/` ཡིག་སྒྱུར་བྱས་) དང་། དེ་ནས་ install root ནང་ ZTF2Z ཡིག་སྒྱུར་བྱེད།
-མདོར་ལམ་: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`
+ཆེད་མངགས་ཕབ་ལེན། [དཔེ་དེབ་ཆ་ཚང་དང་འབྲེལ་བའི་མཉེན་ཆས། 553 MB] https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip ཕབས་ལེན་བྱེད་པ། སྣུམ་འཁོར་གྱི་དྲ་ལམ་ནས་བཏོན་ཏེ་ `启动语音输入.bat` བེད་སྤྱོད་བྱེད་པ།
+ཡིག་སྣོད་འགོ་བཙུགས་ནིའི་དོན་ལུ་ ནང་ཐིག་གང་རུང་གི་ནང་ **Ctrl+Space** ཨེབ་ཞིནམ་ལས་ ལོག་ཨེབ་གཏང་།
+ལག་རྩལ་གྱི་སྒྲིག་བཀོད། གཞུང་འབྲེལ་གྱི་ v2.6 client.zip/server.zip དང་ SenseVoice འདྲ་བཤུས་ཕྱིར་བཏོན་བྱེད་དེ་ `git apply patch.diff` རྩ་བའི་ནང་འཇུག་བྱེད་ (ཡང་ན་ `overlay/` ཡིག་སྒྱུར་བྱེད་) ། དེ་ནས་ `scripts/` ཡིག་སྒྱུར་གྱིས་རྩ་བའི་ནང་འཇུག་བྱེད།
+འདྲ་བཤུས་ལམ་བུ། `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`
 
 ## དགོས་མཁོ་
 
-Windows སྒྲིག་འཇུག་བྱས་ཚད། 2.6 ཐོན་རིམ་ 5.7.1 ནང་དུ་ཚོད་ལྟ་བྱས་ཟིན། ཟླ 4 སྔོན་ལ་གསར་བཅོས་བྱས།
+Windows with official v2.6 client/server plus SenseVoice-Small-ONNX model (~414 MB, upstream releases ལས་ཕབ་ལེན་བྱས་པ། ད་ལྟའི་ནང་མ་ཚུད་)
 
 ## གྲོས་ཆོད།
 
-- མདོར་བ་དང་ལག་ལེན་ཆས། འདི་ནང་མ་ཡིན། ⁇ གཞི་རྟེན་པད་ཀེཊ་དང་ཡིག་འབྲུ་ཙམ་ (KB ༡༢ ལ་རག་ཙམ་)
-- ཕྱོགས་གོང་གི་གསར་བཅོས་ཀྱིས་ཁེབས་ཀྱི་འགྱུར་བཅོས་ལ་ overwritten བསྒྱུར་བཅོས་དང་ re-patching དགོས་; Ctrl+Space འདི་བསྐྱར་བཀོད་བྱས་ཡོད། `config_client.py` shortcuts (དཔེར་ན། F9, Alt+Q) ནང་བསྐྱར་བཀོད་བྱེད།
+- འདྲ་བཤུས་དང་ལག་བསྟར་མ་ཐུབ་པའི་ཡིག་སྣོད་འདི་ནང་མེད། ⁇ source patches and scripts (a few dozen KB)
+- སྟེང་གི་རིམ་པ་གོང་དུ་བསྐྱར་བཅོས་བྱས་ན་ overlay འགྱུར་བ་རྣམས་གསར་དུ་འབྲི་དགོས་པ་དང་། ཡང་བསྐྱར་རགས་པར་བྱ་དགོས། Ctrl+Space ལ་སྒེར་འཇོག་བྱེད་དེ་ `config_client.py` ཐབས་ལམ་ཕྲ་རིང་ (དཔེར་ན་ F9, Alt+Q) ནང་བསྐྱར་བཀོད་བྱེད་དགོས།
 
 ## ལག་ཁྱེར་དང་ཁེ་དོན།
 
-Upstream HaujetZhao/CapsWriter-Offline ནི་ MIT ཡིན།; འདི་ནང་ལུ་ བཀྲམ་སྤེལ་དང་ ཡིག་འབྲུ་ཡང་ MIT ཡིན། ReadME.md མཐོང་རོགས།
+Upstream HaujetZhao/CapsWriter-Offline ནི་ MIT ཡིན། ད་ལྟའི་དྲ་ཚིགས་དང་རྩོམ་ཡིག་རྣམས་ཀྱང་ MIT ཡིན། ⁇ README.md ལ་གཟིགས།
 
 ---
 

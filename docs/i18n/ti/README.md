@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# CapsWriter-Offline ናይ ቻይና ተወሰኸት ሕታም (Ctrl+Space toggle)
+# CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Spaces toggle) ናይ ቻይንኛ ዝተመሓየሸ ሕታም
 
-ናይ ክሊየንት ምንጪ ፓች ምስ Windows supervisor/autostart scripts for HaujetZhao/CapsWriter-Offline v2.6። ነቲ ናይ መኽፈቲ ካፕስሎክ-to-talk ብ Ctrl+Space ትብል ተኪኡ፡ ዳግም ምጅማር ዕንቅፋት፣ መስኮታት ኮንሶል፣ ዝጠፍኡ ምልክታትን ዘይተመልሱ መስርሕታትን ይፍታሕ።
+ናይ ደንበኛ ምንጪ ምትዕርራይ ምስ ናይ ዊንዶውስ ሓላዊ/ኣውቶስታርት ስክሪፕት ን HaujetZhao/CapsWriter-Offline v2.6. ናይ Ctrl+Space ምቅይያር ብምጥቃም ናይ Hold-CapsLock-to-talk ይትካእ፡ ከምኡ'ውን ናይ ዳግመ ምጅማር ውድቀታት፣ ናይ ኮንሶል መስኮት፣ ዝጎደሉ መረዳእታታትን ዘይተመለሱ ስርሓትን የዐርይ።
 
 ## ባህርያት
 
-- Ctrl+Space ምስ ናይ ሓቂ ተሃድሶ + ቁልፍ ምትእስሳር ምጭባጥ; እቲ ቁልፍ ብምሓዝ ኣይሰርሕን፣ ንጹህ ቦታ ድማ ኣይትንክፍ
-- ብኮድ ዝተፈጥረ ውህደት ናይ ምጅማር/ማእለያ ድምጺ ምልክታት (ብዘይ ኣድላይነት ኣታዊታት) ፤ ስቕታ ናይ ጠቐመተ ነጥቢ ጥራይ ኣይኣቱን።
-- ነባሪ ሞተር ናብ SenseVoice ተቐዪሩ (ብሲፒዩ ዝቐልጠፈን ቅኑዕ ዝኾነን፣ ኣብ ውሽጢ ዝተሰርሐ መቐመጢ) ፡ ሞዴላትን ፕሮቶኮልን ዘይተነከሱ
-- ሓላፊ፡ ኣብ ነፍሲ ወከፍ 4 ሰከንድ: ጥዕና ናይ ኦም መስርሕ ይመርምሮ፣ ብሮክየንፒፕ፣ ፖርት 6016፣ ኩነታት ምትእስሳር፣ ነቲ ዝወደቐ ክፋል ድማ ዳግም ይጅምር
-- ቆልዑ ብ CREATE_NO_WINDOW (ብጸሊም ኮንሶል መስኮት) ተጀሚሩ; ዝተደበቀ VBS ምጅማር ከምኡ'ውን ናይ ምምዝጋብ ኣውቶ-ማጅማራት
+- Ctrl+Space-press-to-toggle with real modifier+key matching; ነቲ ቁልፊ ምሓዝ ኣይሰርዝን፣ ከምኡ'ውን ስፕሊን ስፓይስ ኣይትንከፍን
+- ኣብ ኮድ ዝተፈጥሩ ናይ ድምጺ ምልክታት ምጅማር/ምቁራጽ (ኣታዊታት ኣየድልዩን) ፡ ናይ ምልክት-ነገር ጥራይ ዝምታ ኣይክተኣታቶን እዩ
+- ናይ ነባሪ ሞተር ናብ SenseVoice ተቐይሩ (ዝቐልጠፈን ኣብ ሲፒዩ ዝሓየለን፣ ዝተተኽለ ምልክታት ነጥቢ) ፡ ሞዴላትን ፕሮቶኮልን ዘይተተንከፉ
+- ሓላፊ ኣብ ነፍሲ ወከፍ 4 ሰከንድ ይምርምሮ: ናይ መስርሕ ኦም ጥዕና፡ BrokenPipe፡ ወደብ 6016፡ ኩነታት ምትእስሳር፡ ከምኡ'ውን እቲ ዝፈሸለ ክፋል ዳግም ይጅምር
+- ቆልዑት ብ CREATE_NO_WINDOW ተጀሚሮም (ጸሊም ኮንሶል መስኮት የብሉን) ፡ ዝተሓብአ VBS ምጅማር ከምኡ'ውን ብምርጫ ናይ ቡት ኣውቶስታርት
 
 ## ቀልጢፍካ ምጅማር
 
-ምክክር፦ [ሙሉእ ባንድ ምስ ሞዴል፡ 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip] Download፣ ካብ ናይ ስርዓት ድራይቭ ወጺኡ `启动语音输入.bat` ንክትሰርሕ።
-ንምስኣል ንምጅማር ኣብ ዝኾነ ናይ መእተዊ ሜዳ **Ctrl+Space** ጸቕጢ ግበር፡ ድሕሪኡ ድማ ነቲ ጽሑፍ ንምእታው ዳግም ጸቕጢ።
-ናይ ኢድ ምትዕርራይ: ወግዓዊ v2.6 client.zip / server.zipን ሞዴል SenseVoiceን ኣውጺእካ፣ `git apply patch.diff` ኣብ ሱር (ወይ `overlay/` ኮፒ) ብምስራሕ፡ ድሕሪኡ `scripts/` ናብ መትከል ሱር ክትኮፕይ።
-ናይ ሞዴል መገዲ: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`
+ዝፍቀደሉ፦ ነቲ [ሙሉእ ቅጥዒ ምስ ሞዴል፡ 553 ሜጋባይት] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip) ፡ ካብቲ ናይ ስርዓት ድራይቭ ኣውጺእካ `启动语音输入.bat` ኣካይድ።
+ምዝገባ ንምጅማር ኣብ ዝኾነ ናይ ምእታው ሜዳ **Ctrl+Space** ጸዓኑ፡ ነቲ ጽሑፍ ንምእታው ድማ ደጊምኩም ጸዓኑ።
+ናይ ኢድ ምትዕርራይ: ወግዓዊ v2.6 client.zip / server.zip ን SenseVoice ሞዴል ኣውጺእካ `git apply patch.diff` ኣብ ሱር (ወይ `overlay/` ቅዳሕ) ኣካይድ፡ ድሕሪኡ `scripts/` ናብ ሱር መትከል ቅዳሕ ግበር።
+ናይ ሞዴል መንገዲ፡ `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`
 
 ## ብቕዓታት
 
-Windows ምስ ወግዓዊ v2.6 ክሊየን/ሰርቨር + SenseVoice-Small-ONNX ሞዴል (~414 MB፡ ካብ ቅድሚት ዝወጸ ወጽዓታት ዝተወከበ፡ ኣብዚ ኣይተካተተ)
+ዊንዶውስ ምስ ወግዓዊ v2.6 ክላይንት/ሰርቨር ብ SenseVoice-Small-ONNX ሞዴል (~414 ሜጋባይት፣ ካብ ናይ ቅድሚት ዝወጽኡ ሕታማት ዝተወረደ፣ ኣብዚ ኣይካተተን) ።
 
 ## ትሕዝቶ
 
-- ሞዴላትን ተኻይዳትን ኣብዚ repo ⁇ ናይ ምንጪ ፓችታትን ስክሪፕትታትን ጥራይ (ገለ ደርዘን KB) ኣይኮኑን።
-- ንቅድሚት ዝካየድ ዘሎ ምዕባለታት ናይ ምትዕርራይ ለውጢታት ይጽሓፍን ዳግም ክጥመቕን የድልዮ፣ Ctrl+Space ተዳልዩ፡ ኣብ `config_client.py` ቅጽበታዊ መገዲ (ለምሳሌ F9, Alt+Q) እንደገና ይቐይሮ።
+- ሞዴላትን ዝፍፀሙ ሰነዳትን ኣብዚ ሪፖ ኣይርከቡን ⁇ ናይ ምንጪ ቅጥዕታትን ስክሪፕት (ውሑዳት ዓሰርተታት ኪ.ባ) ጥራይ እዮም።
+- ኣብ ላዕሊ ዘሎ ምምሕያሻት ንለውጢታት ልዕል ይጽሕፎን ዳግማይ ምትዕርራይ የድልዮን። Ctrl+Space ዝተሓለወ እዩ፡ ኣብ `config_client.py` shortcuts (ለምሳሌ F9, Alt+Q) ዳግመ-ምጥቃም።
 
 ## ፍቃድ & ክሬዲት
 
-Upstream HaujetZhao/CapsWriter-Offline MIT እዩ፤ ኣብዚ ድማ ፓችታትን ስክሪፕትን MIT እዮም ⁇ README.md ርአ
+Upstream HaujetZhao/CapsWriter-Offline ናይ MIT እዩ፤ ኣብ'ዚ ዝርከቡ ፓችታትን ስክሪፕትታትን እውን ናይ MIT እዮም ⁇ README.md ተመልከት።
 
 ---
 

@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# CapsWriter-Offline versi Cina Diperkaya (Ctrl+Space toggle)
+# CapsWriter-Offline Cina Enhanced Edition (Ctrl+Space toggle)
 
-Patch sumber klien plus skrip supervisor/autostart Windows ke HaujetZhao/CapsWriter-Offline v2.6. Ganti fungsi "tahan CapsLock untuk berbicara" jadi toggle Ctrl+Space, sareng perbaiki kegagalan restart, jendela console, kehilangan petunjuk, sareng proses yang tidak dipulihkan.
+Patch sumber klien plus Windows supervisor/autostart scripts for HaujetZhao/CapsWriter-Offline v2.6. Ngagantikeun hold-CapsLock-to-talk kalawan Ctrl+Space toggle, sarta ngalereskeun gagal restart, jandela konsol, cue anu leungit jeung prosés nu teu cageur.
 
 ## Fitur-fitur
 
-- Tekan Ctrl+Space untuk toggle, dengan sesuai modifikasi + tombol nyata; menahan tombol tidak membatalkan, sementara Space biasa tetap tak terpengaruh.
-- Suara petunjuk mulai/berhenti dibangkitkan di kode (tidak perlu aset); tidak dimasukkan keheningan hanya untuk tanda baca.
-- Mesin default diganti jadi SenseVoice (lebih cepat dan akurat di CPU, dengan tanda baca bawaan); model dan protokol tetap tak berubah
-- Sipaté wates 4 s: kesehatan pohon prosés, BrokenPipe, port 6016, status koneksi, sareng mewangun ieu di luar jeneng gagal
-- Anak-anak dinaonkeun CREATE_NO_WINDOW (tida keur jendela console hitam); startup VBS tiasa dihentikkeun sareng otomatis ngeunaan saat start-up
+- Ctrl+Space pencét-to-toggle jeung nyata modifier+key cocog; nahan kenop teu ngabatalkeun, sarta polos Space henteu kapangaruhan
+- Nyintésis mimiti / eureun sinyal audio dihasilkeun dina kode (euweuh aset diperlukeun); tiiseun tanda baca-hijina teu diasupkeun
+- Mesin standar dialihkeun ka SenseVoice (langkung gancang sareng langkung akurat dina CPU, tanda baca internal); modél sareng protokol henteu keuna
+- Supervisor cék unggal 4 s: kaséhatan tangkal prosés, BrokenPipe, port 6016, sambungan kaayaan, sarta restarts bagian gagal
+- Barudak dibuka ku CREATE_NO_WINDOW (teu aya jandéla konsol hideung); VBS startup disumputkeun sareng opsional boot autostart
 
 ## Mimiti Gancang
 
-Disarankan: unduh [bundle lengkape kana model, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), ekstrak di luar drive sistem, lan jalankeun `启动语音输入.bat`.
-Tekan **Ctrl+Space** di wilayah input mana wae pikeun mula rekaman, lalu tekan kaneunang pikeun masukkeun teks.
-Patch manual: ekstrak zip resmi v2.6 client.zip / server.zip sareng model SenseVoice, jalankan `git apply patch.diff` di akar (atau salin `overlay/`), lalu salin `scripts/` ke akar instalasi.
-Jalur model: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+Disarankeun: ngundeur [paket lengkep sareng modél, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), ékstrak luar drive sistem sareng ngajalankeun `启动语音输入.bat`.
+Pencét **Ctrl+Space** dina widang input mana wae pikeun ngamimitian ngarékam, teras pencét deui pikeun ngalebetkeun téks.
+Patch manual: extract official v2.6 client.zip / server.zip and the SenseVoice model, run `git apply patch.diff` in the root (or copy `overlay/`), then copy `scripts/` to the install root.
+Jalur modél: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Syarat
 
-Windows ngan kana klien/server resmi v2.6 plus model SenseVoice-Small-ONNX (~414 MB, didowahkeun tina rilis upstream, teu dihontek di sini).
+Windows kalayan v2.6 resmi klien / server ditambah modél SenseVoice-Small-ONNX (~ 414 MB, diundeur ti rilis upstream, henteu kalebet di dieu).
 
 ## Catetan
 
-- Model sareng eksekutabel teu dina repo ieu — cuma patch sumber sareng skrip (beberapa ratus KB).
-- Pembaruan upstream mewangun perubahan overlay sareng meneuhaan re-patching; Ctrl+Space dihentikkeun, relokasikaneun di shortcut `config_client.py` (misalnya F9, Alt+Q).
+- Modél jeung executables teu di repo ieu ⁇ ngan patches sumber na Aksara (sababaraha belasan KB).
+- Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Lisénsi & Kredit
 
-HaujetZhao/CapsWriter-Offline di upstream diizinkan MIT; patch sareng skrip di sini juga MIT — lihat README.md.
+Upstream HaujetZhao/CapsWriter-Offline nyaéta MIT; patch jeung skrip di dieu ogé MIT ⁇ tingali README.md.
 
 ---
 
