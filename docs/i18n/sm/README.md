@@ -2,35 +2,35 @@
 
 # CapsWriter-Offline Saina Faʻaleleia Lomiga (Ctrl+Space toggle)
 
-Client puna faaleleia faaopoopo Pupuni pule / autostart tusitusiga mo HaujetZhao/CapsWriter-Offline v2.6. suia taofi-CapsLock-e talanoa i se Ctrl + avanoa toggle, ma faasaʻo toe amata toilalo, faamalama console, leiloa faailoilo ma faagasologa e lei toe maua.
+Client source patch plus Windows supervisor/autostart scripts for HaujetZhao/CapsWriter-Offline v2.6. Replaces hold-CapsLock-to-talk with a Ctrl+Space toggle, and fixes restart failures, console windows, missing cues and unrecovered processes.
 
 ## Vaega
 
-- Ctrl+Space press-to-toggle ma moni modifier+key fetaui; taofi le ki e le faaleaogaina, ma avanoa faigofie e le aafia
-- Faʻatulagaina amata / taofi leo faʻailoina i le code (leai ni aseta manaʻomia); na o punctuation-vaai le filemu e le aofia ai
-- Faʻasologa o afi masani i le SenseVoice (sili atu le saoasaoa ma le saʻo i luga o le CPU, tuʻufaʻatasia punctuation); faʻataʻitaʻiga ma maliega e leʻi paʻi
-- E siaki e le pule i le 4 sekone taʻitasi: tulaga o le laau faagasologa, BrokenPipe, port 6016, tulaga fesootaiga, ma restarts vaega ua toilalo
-- Tamaiti amataina ma CREATE_NO_WINDOW (leai ni faamalama uliuli console); VBS afifi startup ma le filifiliga boot autostart
+- Ctrl+Space press-to-toggle with real modifier+key matching; o le taofiofia o le ki e lē faalēaogāina, ma e lē aafia ai le avanoa
+- Synthesized amata / taofi leo faʻailo na faia i le code (leai ni mea taua manaʻomia); o le punctuation-na o le filemu e le faʻaofiina
+- afi faaletonu fesuiaʻi i SenseVoice (televave ma sili atu le saʻo i luga o CPU, fausia-i faailoga tusi); faataitaiga ma maliega untouched
+- Siaki e le supavaisa 4 s uma: faagasologa o le soifua maloloina laau, BrokenPipe, taulaga 6016, sootaga tulaga, ma restarts le vaega ua lē mafai
+- Tamaiti faalauiloa ma CREATE_NO_WINDOW (leai se faamalama uliuli console); natia VBS startup ma tuu i le faitalia seevae autostart
 
 ## Amata vave
 
-Fautuaina: sii mai le [faaputuga atoa ma faataitaiga, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), ave i fafo o le taavale faiga ma tamoe `启动语音输入.bat`.
-Press **Ctrl+Space** i so o se fanua sao e amataina le faamaumauina, ona toe fetaomi atu lea e tuu ai le tusitusiga.
-Faʻapipiʻi tusi lesona: ave le aloaia v2.6 client.zip / server.zip ma le SenseVoice faʻataʻitaʻiga, tamoʻe `git apply patch.diff` i le aʻa (po kopi `overlay/`), ona kopiina lea o le `scripts/` i le faʻapipiʻiina o le aʻau.
+Fautuaina: download le [atoatoa faaputuga ma faataitaiga, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), aveese mai fafo o le faiga taavale ma taufetuli `启动语音输入.bat`.
+Press **Ctrl+Space** i so o se fanua sao e amata ai le faamaumauina, ona toe fetaomi lea e faaofi ai le mau.
+Tusi lesona patch: aveese aloaia v2.6 client.zip / server.zip ma le SenseVoice faʻataʻitaʻiga, tamoe `git apply patch.diff` i le aʻa (poʻo kopi `overlay/`), ona kopi lea o le `scripts/` i le faʻapipiʻi aʻa.
 Faataitaiga ala: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Manaoga
 
-Pupuni ma aloaia v2.6 tagata e faaaogāina auaunaga / faigaluega faaopoopo SenseVoice-Small-ONNX faataitaiga (~ 414 MB, sii mai lomiga upstream, e le aofia ai iinei).
+Pupuni ma aloaia v2.6 kalani / faigaluega faaopoopo SenseVoice-Laiti-ONNX faataitaiga (~ 414 MB, sii mai i luga o le tuusaunoaga, e le o aofia ai iinei).
 
 ## Faʻamatalaga
 
-- Models ma executables e le o i lenei repo ⁇ na puna patches ma tusitusiga (o ni nai dozen KB).
-- Upstream upgrades overwrite suiga overlay ma manaomia toe patching; ua taofia Ctrl+Space, re-mapa i `config_client.py` shortcuts (eg F9, Alt+Q).
+- Faataitaiga ma executables e le o i lenei repo ⁇ na puna patches ma tusitusiga (a nai tasene KB).
+- Upstream faaleleia overwrite suiga overlay ma manaomia toe patching; ua taofia Ctrl + Space, remap ai i auala 'alo `config_client.py` (eg F9, Alt + Q).
 
 ## Laisene & Faaunetupe
 
-Upstream HaujetZhao/CapsWriter-Offline o MIT; patches ma tusitusiga iinei o MIT foi ⁇ tagai README.md.
+Upstream HaujetZhao/CapsWriter-Offline o MIT; patches ma tusitusiga iinei e MIT foi ⁇ vaʻai README.md.
 
 ---
 
