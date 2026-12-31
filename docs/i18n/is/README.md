@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# CapsWriter-Offline Chinese Enhanced Edition (Tk.
+# CapsWriter-Offline kínverska bætt útgáfa (Ctrl+Space toggle)
 
-Kundin kjarnapattið auk Windows yfirstjórnaraðila/auta byrjunar skriftar fyrir HaujetZhao / CapsWriter-Offline v2.6. Skiptir hold-CapsLock-to-tal við Ctrl + Space toggle og bætir upp afbyrjunarvik, konsoli glugga, saknar vísbendingar og ekki endurheimtuð ferli.
+Viðskiptavinur uppspretta viðbót auk Windows umsjónarmaður / sjálfvirk upphafsrit fyrir HaujetZhao / CapsWriter-Offline v2.6. Skiptir út hold-CapsLock-to-talk með Ctrl + Space toggle, og leysir endurræsa bilun, console glugga, vantar vísbendingar og unrecovered ferli.
 
 ## Líkleikar
 
-- Ctrl+Space press-to-toggle með raunverulegum breyting + lykil samsvarandi; halda lyklinum ekki aflýsir, og hrein Space er óafsárað
-- Snúin upp/stop hljóðmerki sem eru gerðar í kóða (ekki þarf að hafa eignir); ekki er sett inn þögnin með aðeins greinargreiningu
-- Foruðandi vél breytt í SenseVoice (hraðar og nákvæmari á CPU, innbyggður stafræðafráskrá); módel og forrit óþætt
-- Eftirlitsmaður skoðar hvert fjögur sek. Hæfi viðgerðarbúa, BrokenPipe, hafnið 6016, sambandsstandi og starfar aftur á svekktu hluta
-- Börn voru settir á gang með CREATE_NO_WINDOW (engar svörtar hliðstæður); leyndi VBS upphaf og valfrjáls aftöku sjálfkrafa
+- Ctrl + Space press-to-toggle með alvöru breytir + lykill samsvörun; halda lykilinn ekki aflýsa, og plain Space er óbreytt
+- Samsettar upphaf/stöðvun hljómmerki sem mynduð eru í kóða (engar eignir nauðsynlegar); hljóð sem aðeins er skilgreind með táknum er ekki sett inn
+- Sjálfgefin vél er skipt yfir í SenseVoice (hraðara og nákvæmari á CPU, innbyggður táknarmerki); líkanir og samningur ósnortnir
+- Eftirlitsmaður athugar hvert 4 s: ferli tré heilsu, BrokenPipe, höfn 6016, tengingu ástand, og endurskoðar mistök hluti
+- Börn hleypt af stað með CREATE_NO_WINDOW (engir svartir gluggar á leikjatölvunni); falinn VBS upphaf og valfrjáls opnun
 
 ## Hraða byrjun
 
-Tilráðlegt: hlaðið niður [fullur bundill með módeli, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), tekjið út fyrir kerfisstýrið og keyrið `启动语音输入.bat`.
-Þrýstið á **Ctrl+Space** í hvaða innskráningarviði sem er til að byrja að taka upptöku og ýtið svo aftur til að setja textan.
-Handbundið patch: taka út opinbera v2.6 client.zip / server.zip og SenseVoice líkan, keyra `git apply patch.diff` í rótinni (eða afrita `overlay/`), svo afrita Ztp2Z til uppsetningar rótinna.
-Ljósleið: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+Mælt er með því að hlaða niður [fullur pakki með fyrirmynd, 553 MB] (https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), draga úr utan kerfisflöt og keyra `启动语音输入.bat`.
+Þrýstið **Ctrl+Space** í hvaða inntakshliði sem er til að hefja upptöku og ýtið svo aftur til að setja inn textann.
+Handvirk viðbót: útdráttur opinbert v2.6 client.zip / server.zip og SenseVoice líkan, keyra `git apply patch.diff` í rótinni (eða afrita `overlay/`), síðan afritaðu `scripts/` í root uppsetningu.
+Leið líkansins: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Þörf
 
-Windows með opinbera v2.6 viðskiptavin/servara auk SenseVoice-Small-ONNX líkur (~414 MB, hlaðið niður úr uppstreymisútgáfum, ekki innifalið hér).
+Windows með opinberum v2.6 viðskiptavinur / netþjónn auk SenseVoice-Small-ONNX líkan (~ 414 MB, hlaðið niður frá uppstreymis útgáfum, ekki innifalinn hér).
 
 ## Viðskiptablaði
 
-- Módel og framkvæmdafærslur eru ekki í þessari repo ⁇ aðeins kjarnspötum og skriptum (fáar tugir KB).
-- Upstream uppfærslur yfirskrifa breytingar á yfirlagningu og krefjast endurpatching; Ctrl+Space er geymt, umskrá það í `config_client.py` snarleiðum (t.d. F9, Alt+Q).
+- Models og executables eru ekki í þessu repo ⁇ aðeins uppspretta patches og handrit (fáir tugi KB).
+- Upstream uppfærslur yfirskrifa breytingar á yfirlagningu og krefjast endurskoðunar; Ctrl + Space er bókað, endurskrá það í `config_client.py` snarleiðum (t.d. F9, Alt + Q).
 
 ## Leyfingar og lán
 
-Upstream HaujetZhao/CapsWriter-Offline er MIT; patches og skriftir hér eru einnig MIT ⁇ sjá README.md.
+Upstream HaujetZhao/CapsWriter-Offline er MIT; plástur og handrit hér eru einnig MIT ⁇ sjá README.md.
 
 ---
 
