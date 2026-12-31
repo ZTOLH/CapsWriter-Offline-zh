@@ -2,35 +2,35 @@
 
 # CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle)
 
-Cellel tagdi ɓesngu Windows mawɗo/ autostart script for HaujetZhao/CapsWriter-Offline v2.6. O jeyta doololugo-CapsLock to talk bee ctrl+Space, o jeyta fuɗɗituki, windows console, signalji ɗi ɗon maaki e kuuɗe ɗe ɓe mbaawataa warugo.
+Wurtinol ɓesdugo aslu maccuɗo be jaawal Windows/autostart scriptji ngam HaujetZhao/CapsWriter-Offline v2.6. Waylitta hold-CapsLock-to-talk bee Ctrl+Space toggle, e ɗon laɓɓina fuɗɗam maɓɓol je wala, windowji console, kujeji je wala be kuuɗe je heɓataake.
 
 ## Feddeeji
 
-- Ctrl+Space press-to-toggle e modifier real+key match; hakkilantaaki key naa'a fawta, nden plain Space naa'a hawti
-- Ɗee koode fuɗɗam/ɓaawo ɓesngu ɗi ɓe waɗi nder code (koode ɗe ɓe yiɗi naa); ɗum addata no'o ɗon waɗana tan
-- Motori default fuɗɗii to SenseVoice (ko ɓuri saffugo e ɓurgo ha CPU, taƴuki nder nder); modelle e protocol ɗon hawta
-- Mawɗo ɗon ɗaɓɓita ko'e 4 s: ɓandu tagdi, BrokenPipe, port 6016, haala hawtaade, e fuɗɗugo jeewte moƴƴande
-- Ɓiɓɓe fuɗɗii e CREATE_NO_WINDOW (ko walaa jaŋde console ɓaleeɓe); VBS fuɗɗugo ɓoygo e boot autostart
+- Ctrl+Space press-to-toggle be real modifier+key matching; joɗɗinugo key ɗon itta, e Plain Space wala batte
+- Wattinol fuɗɗam/dammugo ko wurtini nder code (wala kujeji je mari haaje); silent je ɗon laara hauti be punctuation tan wala.
+- Moottore default wayli haa SenseVoice (ko ɓuri jaawal e ko ɓuri laaɓugo ha CPU, punctuation nder-go'o); modelji be protocol je wala memama
+- Supervisor ɗon laara kala 4 sec: hurgol lekki jahol, BrokenPipe, port 6016, larula kawtal, e fuɗɗitinan kujeji je wala
+- Ɓikkon fuɗɗama be CREATE_NO_WINDOW (wala windowji console ɓale); VBS je ɗon suuɗa e optional boot autostart
 
 ## Fedde fuɗɗam
 
-Hino noddoto: downloada [full bundle with model, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), ƴettude yaasi ɓaawo ɓamgal sistem e jaɓɓude `启动语音输入.bat`.
-Fuli **Ctrl+Space** nder fannu fuɗnaaki ngam fuɗɗugo jaaynde, nden boo fooli ɗiɗaɓu ngam hawtaade ɗemngal.
-Wano taƴo: ƴettude v2.6 client.zip / server.zip e model SenseVoice, waɗugo `git apply patch.diff` nder root (ko copy `overlay/`), nden coppa `scripts/` to root installation.
-laawol model: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+Lustini: download [full bundle with model, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), wurtin ha yaasi drive sistem be huwugo `启动语音输入.bat`.
+Maktel **Ctrl+Space** ha nder nokkuure nastol ngam fuɗɗugo windi, nden maɓɓel fahin ngam nastinugo bindol.
+Jaɓɓorgo Dabare: itta official v2.6 client.zip / server.zip be SenseVoice model, jaɓ `git apply patch.diff` nder root (ko bo copy `overlay/`), nden copy `scripts/` ha root install.
+Laawol misaalu: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Kootol
 
-Windows be client/server v2.6 official plus model SenseVoice-Small-ONNX (~ 414 MB, jaɓɓii diga ɓaawo release, hawtaayi ɗo).
+Windows be v2.6 official client/server plus SenseVoice-Small-ONNX model (~414 MB, downloaded from upstream releases, wala nder ndu).
 
 ## Nootaaji
 
-- Models e executables naa nder repo ⁇ tan source patches e script (feewte doose KB).
-- Ɓeydaaki ɓesngu fuɗɗam ɓeydata waylude jaayndeeji e ɓeydooji; Ctrl+Space ina jeyaa, ɓeydoo ɗum nder `config_client.py` wayla (misaalu F9, Alt+Q).
+- Modelji be executable'en wala nder ɗo repo ⁇ patches e scriptji source tan (dozenji seɗɗa KB).
+- Fartolji je ɗon ɓesda ɗon jaɓɓa boɗɗum be waylitolji e yiɗi ɓe ɗo waɗa habaru; Ctrl+Space ɗon mari, ɓe ɗo waɗana ɗum nder dabareeji laɓɓinol `config_client.py` (bana F9, Alt+Q).
 
 ## License & Credits
 
-HaujetZhao/CapsWriter-Offline ko MIT; patches e scriptji ɗo kadi MIT ⁇ yi'e README.md.
+Upstream HaujetZhao/CapsWriter-Offline woni MIT; patches be scriptji ɗo'o bo'o ɗon nder MIT ⁇ laara README.md.
 
 ---
 

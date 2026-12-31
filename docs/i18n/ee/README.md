@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle)
+# CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Axɔdzedze)
 
-Client source patch kple Windows supervisor/autostart scriptwo na HaujetZhao/CapsWriter-Offline v2.6. Etsɔ Ctrl+Space trɔna ɖe Hold-CapsLock-to-talk ŋu, eye wòɖɔa nu siwo gblẽ le ɖoɖowɔwɔ ƒe mɔ̃ dzi, akɔɖodzikpɔla me fesrewo, dzesi siwo womekpɔ gbɔ o kple dɔwɔwɔ siwo womeɖe o la ɖo.
+Client source patch plus Windows supervisor/autostart scripts for HaujetZhao/CapsWriter-Offline v2.6. Eɖɔli hold-CapsLock-to-talk kple Ctrl+Space toggle, eye eɖɔa restart failures, console windows, missing cues and unrecovered processes ɖo.
 
 ## Nɔnɔmeawo
 
-- Ctrl+Space Press-to-toggle kple nyateƒe trɔ̃ɖigbalẽvi+gbeƒogbe; ne èlé ʋɔ la, màɖe asi le eŋu o, eye teƒe si me mele o la mekpɔ ŋusẽ ɖe edzi o
-- Wodoa gbeɖegbeɖe ƒe dzesi siwo wotsɔ wɔ ɖoɖowo (siwo mehiã na ŋusẽ aɖeke o); womenaa nuƒoƒo le afi si wodea dzesi ɖo la ko o
-- Wotsɔ mɔ̃ si dzi woda asi ɖo la yi SenseVoice (si le kplamatsɛ eye wòle pɛpɛpɛ wu, nuŋɔŋlɔdzesi si wowɔ ɖe eme); modɛl kple ɖoɖowɔɖia meɖo kpe edzi o
-- Kpɔla kpɔa nu sia nu si dzɔ la gbɔ le sekɛnd ene ɖesiaɖe me: dɔwɔɖui ƒe ati ƒe lãmesẽ, BrokenPipe, mɔ̃ 6016, kadodo ƒe nɔnɔme, eye wògaɖoa akpa si gblẽ la ɖe megbe
-- Ðeviwo do go kple CREATE_NO_WINDOW (amedzroɖuiwo ƒe fesre aɖeke mele eme o); VBS-ɖoƒonu si me womexe o kple afɔɖeɖe si dzi woazãna le mɔa dzi la
+- Ctrl+Axɔ-ƒonɔamesi-ta-to-toggle kple modifier+key matching; key dzi nɔnɔ meɖea asi le eŋu o, eye Aƒe ƒe akpa si mele eme o la hã metoa edzi o
+- Wowɔ nya siwo fia be woadze egɔme/adzudzɔ la le mɔ̃ dzi (wohiã nu bubuwo o); wometsɔ nya si fiaa nuŋɔŋlɔawo ko la kpe ɖe eŋu o
+- Mɔ̃ si le mɔ̃a dzi la trɔ zu SenseVoice (e nye esi de ŋgɔ wu eye wòsɔ nyuie wu le CPU, kple nuŋɔŋlɔdzesi siwo le eme); womete ŋu kpɔ modelawo kple ɖoɖowɔɖi siwo li la o
+- Dzɔla la léa ŋku ɖe nu sia ŋu le sekɛnd 4 ɖesiaɖe me: dɔwɔna ƒe ati ƒe nɔnɔme, BrokenPipe, port 6016, kadodo ƒe nɔnɔme, eye wògadzea akpa si gblẽ la gɔme
+- Ðeviwo dze egɔme kple CREATE_NO_WINDOW (dzidzɔƒe yibɔwo mele console windows o); VBS ƒe gɔmedzedze si le ɣaɣla kple boot autostart tiatia
 
 ## Dze egɔme kaba
 
-Nu si wòle be nàwɔ: Da [nu siwo katã le nu me kple kpɔɖeŋu, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip la ɖi, nàɖe wo ɖa le sisimenuŋusẽfianu la gbɔ eye nàtsɔ `启动语音输入.bat` adze edzi.
-Ne èdi be yeadze egɔme ŋlɔm la, te **Ctrl+Space** ɖe nuɖuxi ɖesiaɖe me, eye nàte eŋu ake atsɔ ade nuŋlɔɖia.
-Asinuŋɔŋlɔgbalẽ: ɖe client.zip / server.zip ƒe version 2.6 si nye asinuŋɔŋlɔdzesi la kple SenseVoice ƒe kpɔɖeŋua, do `git apply patch.diff` le ke me (alo kɔ `overlay/`), eye nàɖe `scripts/` ɖe ke me.
-Mɔ si dzi míato la nye `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+Akɔfa: download the [full bundle with model, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), ɖe wo le system drive la me eye nàtsɔ `启动语音输入.bat` awɔ dɔe.
+Zi **Ctrl+Space** dzi le nuŋɔŋlɔ ƒe akpa ɖesiaɖe me be nàdze nuŋlɔɖi gɔme, eye gaƒo edzi ake ne nàde ŋɔŋlɔa.
+Asitɔtrɔ le asitelefon ŋu: ɖe asi tso client.zip / server.zip ƒe v2.6 kple SenseVoice model la me, zã `git apply patch.diff` le root (alo gbugbɔ ŋlɔ `overlay/`), eyome gbugbɔ ŋlɔ zTP2Z yi install root me.
+Mɔ si dzi woato awɔ ɖoɖo: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Ele be woawɔ nu
 
-Windows si me client/server version 2.6 kple SenseVoice-Small-ONNX ƒe kpɔɖeŋu (~ 414 MB, siwo wofɔ tso ŋgɔgbemenuwo me la mele eme o).
+Windows kple v2.6 client/server plus SenseVoice-Small-ONNX model (~414 MB, downloaded from upstream releases, not included here).
 
 ## Ŋɔŋlɔwo
 
-- Nu siwo wotsɔ wɔa dɔ le nu siawo me la menye mɔ̃wo kple nuŋɔŋlɔdzesi siwo dzi woato (GB akpe ʋɛ aɖewo) koe le repo sia me o.
-- Ne wowɔ ŋgɔgbededewo la, woŋlɔa nu siwo trɔna ɖe edzi la ɖe edzi eye wodea ŋugble tso eŋu; Ctrl+Space nye teƒe si wolɔ̃na be woaɖo ta `config_client.py`-toƒe kpuiwo me (le kpɔɖeŋu me F9, Alt+Q).
+- Models kple executables mele repo sia me o ⁇ source patches kple scriptwo koe le eme (gbadzɛ ʋɛ aɖewo).
+- Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space nye esi wodzra ɖo ɖi, woɖɔe ɖo le `config_client.py` shortcuts (le kpɔɖeŋu me F9, Alt+Q).
 
 ## Mɔɖeɖe & Gaɖenɔnɔ
 
-HaujetZhao/CapsWriter-Offline nye MIT; patches kple script siwo le afi sia hã nye MIT ⁇ kpɔ README.md.
+Upstream HaujetZhao/CapsWriter-Offline nye MIT; patches kple scriptwo le afi sia hã nye MIT ⁇ kpɔ README.md.
 
 ---
 

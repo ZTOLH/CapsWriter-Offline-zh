@@ -2,35 +2,35 @@
 
 # CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle)
 
-Client source patch plus Windows supervisor/autostart scripts for HaujetZhao/CapsWriter-Offline v2.6. Ɛde Ctrl+Space toggle na ɛsiesie Hold-CapsLock-to-talk, na ɛsiesie restart faakoɔ, console windows, ɛnkyerɛw a ɛreyɛ ayera ne nnwuma a wɔnnyae.
+Client source patch plus Windows supervisor/autostart scripts for HaujetZhao/CapsWriter-Offline v2.6. Ɛde Ctrl+Space yɛ adwuma de si hold-CapsLock-to-talk ananmu, na ɛsan di restart failures, console windows, missing cues ne unrecovered processes.
 
 ## Nneɛma a ɛwɔ hɔ
 
-- Ctrl+Space-to-toggle ne modifier+key a edi mu; key no a wɔkura no ntwe, na plain Space nni hɔ a ɛhaw
-- Nkyerεkyerεmu a εma kwan ma wͻnfa kasa no di dwuma wɔ kasa mu (nhyε nnfasoɔ biara); nkrataa a εma nsεm nkutoo no, ɛnka ho
-- Default engine switched to SenseVoice (a ɛreyɛ ntɛm na ɛyɛ pɛpɛɛpɛ wɔ CPU, ponctuation a ɛwɔ mu); nnwom ne protocol nkekae
-- Ɔhwɛfoɔ no hwɛ 4 biara: process tree health, BrokenPipe, port 6016, connection state, na ɔsan bɔ faako a ɛtɔ
-- Mmofra a wɔde CREATE_NO_WINDOW (nso nnwom nkontaabo mfɛnsere) adi dwuma; VBS start a ahinta ne boot auto-start a wɔpaw no
+- Ctrl+Space-to-toggle with real modifier+key matching; key no a w'atwe no nsiw kwan, na Plain Space no nso nka ho
+- Synthesized start/stop audio cues generated in code (no assets needed); no punctuation-only silence is inserted
+- Default engine a wɔsakyera no kɔ SenseVoice (neɛ ɛyɛ ntɛm na ɛkyere adwene wɔ CPU, built-in nsensanee mu); models ne protocol a wɔnkaa ho
+- Supervisor hwɛ 4 s biara: process tree health, BrokenPipe, port 6016, connection state, na restarts ɔfã a anyɛ yie no
+- Mmofra a wɔde CREATE_NO_WINDOW (a wonhyehyɛ console windows) adi dwuma; wɔkora VBS ase ne optional boot autostart
 
 ## Ahyɛase a Ɛtwa Ntɛm
 
-Nkɔmmɔ: twe [fa mfoni no nyinaa, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), yi firi system drive no akyi na kɔyɛ `启动语音输入.bat`.
-Dato **Ctrl+Space** wɔ input field biara mu de bɛhyɛ aseɛ akyerɛw, na afei dato bio de akɔto text no.
-Nnamfo patch: twe official v2.6 client.zip / server.zip ne SenseVoice model no, di `git apply patch.diff` wɔ ntini mu (anaa kɔtwa `overlay/`), na kɔtwe `scripts/` kɔfa to root.
-Nhyehyεe kwan: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+Ahyεase: twe [nkrataafa a εma no nyinaa ne nea yεde asεm no, 553 MB] https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip, twe fi system drive no mu na fa `启动语音输入.bat` di dwuma.
+Hyɛ **Ctrl+Space** wɔ baabi biara a wobɛkyerɛ mu na ama woatumi ahyɛ aseɛ akyerɛw, na afei hyɛ bio de kyerɛ nsɛm no ase.
+Manual patch: twe official v2.6 client.zip / server.zip ne SenseVoice model no, run `git apply patch.diff` wɔ root (anaa copy `overlay/`), na afei fa `scripts/` kɔ install root mu.
+Model path: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Nsεm a wɔde di dwuma
 
-Windows a ɛwɔ Client/Server version 2.6 ne SenseVoice-Small-ONNX (~414 MB, wɔato afi upstream releases mu, ɛnka ho wɔ ha).
+Windows a ne official v2.6 client/server plus SenseVoice-Small-ONNX model (~414 MB, downloaded from upstream releases, not included here).
 
 ## Nkrataa ahodoɔ a etwa sɛ yɛhyehyɛ
 
-- Nhwɛso ne nsɛm a wɔde di dwuma no nni repo yi mu ⁇ nsԑmpattoo ne nkyerɛwee nko (nkrankakra kb).
-- Upstream upgrade no di nsɛm a wɔasesa wɔ so na ɛhia sɛ wɔsan twe ho; Ctrl+Space yɛ baabi a wɔde sie, fa toto ho bio wɔ `config_client.py` abrɛseɛ (sɛ nhwɛsoɔ F9, Alt+Q).
+- Model ne executable nni repo yi mu ⁇ source patches ne scripts (kekae bi a ɛyɛ KB).
+- Upstream upgrades overwrite overlay changes na ɛhia sɛ wɔsan yɛ patching; Ctrl+Space no yɛ reserved, reset it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Adwumayɛ ho agyinatuo ne nkontaabu
 
-Upstream HaujetZhao/CapsWriter-Offline yɛ MIT; patches ne script wɔ ha nso yɛ MIT ⁇ hwɛ README.md.
+Upstream HaujetZhao/CapsWriter-Offline yɛ MIT; patches ne scripts wɔ ha nso yɛ MIT ⁇ hwɛ README.md.
 
 ---
 

@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# CapsWriter-Offline Chincha qillqasqa (Ctrl+Space)
+# CapsWriter-Offline China Qhichwa Rimanakuy (Ctrl+Space)
 
-Client source patch + Windows supervisor / auto start scripts for HaujetZhao/CapsWriter-Offline v2.6.
+HaujetZhao/CapsWriter-Offline v2.6paq, Windows supervisor/autostart scripts nisqawan, CLIENT source patch. Ruraqpa contralinta hap'iy-CapsLock-to-talk nisqamanta Ctrl+Space nisqapi, kaytaq allinchanqa mana allinta qallarinankupaq, consola ventanas, faltasqa señalkuna, mana kutichisqa procesokuna ima.
 
 ## Imaynatan
 
-- Ctrl+Space push-to-toggle, real modifier+key matching; key hap'iyninqa mana ch'anchaykunchu, chaymi Plain Space nisqaqa mana allin
-- K'anchaypi kaqmanta uyarispa, qhichwa simipi kaqmanta qhaway
-- Imaynatam chay motorqa SenseVoice nisqawan puñuyku (CPUpi aswan sinchi, allinpuni, punctuation-pichuschasqa), modelo hinaspa protocolpas mana rikch'akunchu
-- Qhapaq qhawariyqa sapa 4 sekundaq: procesal sach'a, BrokenPipe, puerto 6016, conexión estado, hinaspa mana allin kaqmanta qallariy
-- Wawakuna CREATE_NO_WINDOW (mana ch'iyar p'anqapis) nisqawan llankayta qallarirqanku; VBS qallariyninpi mana rikusqa, chaymantapis allpantin start-ninmi
+- Ctrl+Space push-to-toggle with real modifier+key matching; key mana kanselachu, plain Spacepis mana chinkakunchu
+- Synthesized start/stop audio cues generated in code (no assets needed); punctuation-only silence is not inserted.
+- Sensor voiceman chayachin (mayta usqhay, aswan chanin CPUpi, puntuación wakichisqa); modelowan protocolo mana tupaykunchu
+- Supervisor qhawachin sapa 4 s: proceso sach'a allin, BrokenPipe, puerto 6016, conexión estado, y reinicia la parte fallida
+- Wawa-churinqa CREATE_NO_WINDOW (mana ch'iyar consola ventanaswan); pakasqa VBS qallariy, mana wakllichisqa auto- qallariy
 
 ## Imaynatataq qallariy
 
-Rikun: [full bundle with model, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip-ta descargar, sistema disquesta ukhupi apamuy, `启动语音输入.bat`-ta ruwakun.
-Imaynatataq qelqananpaqqa **Ctrl+Space** nisqawan qhaway, chaymantataq textonta churananpaq kutimuy.
-Manual patch: v2.6 oficial client.zip / server.zip, SenseVoice modelota ch'ichichiy, `git apply patch.diff` rootpi llankay (o `overlay/` copiay), chaymantataq `scripts/` instalay rootman copiay.
-Rurana antacha Yapasqa: z:T0Z
+Rikuchkay: [pakilla pakilla, modelo 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip)), lluqsin sistema discmantawan `启动语音输入.bat` run.
+Kaypi **Ctrl+Space** nisqa pulgunta churay, kaymanta qillqasqa textokunata churanapaq.
+Manual patch: extract official v2.6 client.zip / server.zip and the SenseVoice model, run `git apply patch.diff` in the root (or copy `overlay/`), then copy `scripts/` to the install root. Kaymantaqa, kay pachataqa, chaymanmi apaykachakunchik, chaymantapas, kay pachamanmi chayanchik.
+Modelo: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Imaynanchus
 
-Windows, 2.6-ta serviq/client nisqawan, SenseVoice-Small-ONNX modelowan (~414 MB, upstream versionmanta descargasqa, kaypi mana katasqa).
+Windows nisqawan oficial v2.6 client/server plus SenseVoice-Small-ONNX modelo (~414 MB, upstream llanqakunamanta urayk'usqa, mana kaypichu).
 
 ## Qelqasqa
 
-- Kay repo nisqapiqa manam modelo-kuna, executables-kunapas kachkanchu ⁇ mana chanin patches-kunallapi hinaspa script-kunallapin (kastilla killa KB).
-- Upstream upgradesqa, maypichus cambiasqanta qhelqaspa kutichin; Ctrl+Space nisqa k'anchakun, `config_client.py` shortcuts (e.g., F9, Alt+Q) nisqanpi kutichin.
+- Modelo, ejecutable nisqa imaqa mana kay repo nisqapichu kachkan ⁇ chanin patchkuna, scriptkunallataq (aswan chunka kilobytes).
+- Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Licenciakuna & Creditos
 
-Upstream HaujetZhao/CapsWriter-Offline nisqaqa MIT; kay patches-kunapas, script-kunapas MIT-kunan. README.md qhaway.
+Upstream HaujetZhao/CapsWriter-Offline nisqaqa MIT nisqam; kaypi kaq patchkuna, scriptkunapas MIT nisqam ⁇ qhaway README.md.
 
 ---
 
