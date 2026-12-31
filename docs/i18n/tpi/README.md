@@ -2,35 +2,35 @@
 
 # CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle)
 
-Client source patch plus Windows supervisor/autostart scripts for HaujetZhao/CapsWriter-Offline v2.6. Em i senisim hold-CapsLock-to-talk wantaim Ctrl+Space switch, na stretim ol fail long restart, windo bilong konsol, ol samting i no stap long en na ol wok i no kamap gen.
+Klient source patch plus Windows supervisor/autostart script bilong HaujetZhao/CapsWriter-Offline v2.6. Replaces hold-CapsLock-to-talk with a Ctrl+Space toggle, na fixes restart failures, console windows, missing cues and unrecovered processes.
 
 ## Ol samting
 
-- Ctrl+Space press-to-toggle wantaim toksave bilong senisim tok + key; holim dispela tok i no inap pinisim tok, na plain space i no gat bikpela samting
-- Ol tok i stap long buk bilong statim na stopim tok (no gat samting i mas); no save putim toktok tasol
-- Default engine switched to SenseVoice (fastest and more accurate on CPU, built-in punctuation); ol model na protocol i no bin bagarap
-- Ol man i save skelim ol samting long olgeta 4-pela seken: pasin bilong diwai, BrokenPipe, port 6016, stat bilong koneksen, na kirapim gen hap i no stap gut
-- Ol pikinini i bin statim wantaim CREATE_NO_WINDOW (no gat ol blaken windo bilong konsol); hait VBS stating na opsional boot autostart
+- Ctrl+Space press-to-toggle with real modifier+key matching; holim ki i no ken cancel, na plain Space i no inap
+- Ol i kamapim ol tok bilong kirapim/pasim long kod (no gat wok long kisim ol samting); no gat pawa bilong putim tok
+- Ol i senisim ol mak bilong en long SenseVoice (ol i mekim wok hariap na stret moa long CPU, ol i wokim pinis ol tok bilong makim taim); ol man i no senisim ol model na protokol
+- Supervisor i sekim olgeta 4-pela seken: proses diwai helt, BrokenPipe, port 6016, koneksen stat, na kirapim gen dispela hap i no wok gut
+- Ol pikinini i stat wantaim CREATE_NO_WINDOW (no gat ol blakpela windo bilong konsole); hait VBS stat na opsional boot autostart
 
 ## Kisim Wok hariap
 
-Tok bilong helpim: Download [full bundle with model, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), kisim long narapela hap na ranim `启动语音输入.bat`.
-Paitim **Ctrl+Space** long olgeta input paitim bilong statim rekod, na paitim gen bilong putim tok.
-Man i yusim patch: kisim toksave long v2.6 client.zip / server.zip na SenseVoice model, ran `git apply patch.diff` long rot (o kopim `overlay/`), na bihain kopim ZTF2Z long root bilong putim.
-Model rot: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+Rekomenda: Daunloodim [full bundle with model, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), rausim long sistem draiv na ronim `启动语音输入.bat`.
+Putim **Ctrl+Space** long wanpela hap bilong rait na bai yu ken statim rekoding, na bihain putim gen dispela pes bilong putim teks.
+Manual patch: kisim ofisel v2.6 client.zip / server.zip na SenseVoice model, ronim `git apply patch.diff` long rot (o kopiim `overlay/`), na bihain kopiim ZPT2Z long root bilong instol.
+Rot bilong ol samting i kamap: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Ol samting ol i mas mekim
 
-Ol Windows i gat wok bilong v2.6 client/server na SenseVoice-Small-ONNX (~414 MB, ol i bin kisim long ol upstream version, ol i no insait long dispela hap).
+Windows wantaim v2.6 klient/server na SenseVoice-Small-ONNX model (~414 MB, ol i bin daunlod long ol nupela pablikesen, no stap insait long dispela).
 
 ## Ol not
 
-- Ol modela na ol samting bilong mekim wok i no stap long dispela repo ⁇ tasol ol patch na skripts (wanpela tupela dozen KB).
-- Ol upgrade i save senisim ol senis long overlay na i mas stretim gen; Ctrl+Space i stap, na redim dispela long `config_client.py` shortcuts (empela F9, Alt+Q).
+- Ol model na executable i no stap long dispela repo ⁇ ol source patch na skrip (a few dozen KB).
+- Ol nupela senis long ol samting i kamap long taim bilong ol dispela senis bai senisim ol senis na bai yu mas stretim gen; Ctrl+Space em i reserve, redim gen long `config_client.py` shortcut (olsem F9, Alt+Q).
 
 ## Tok Pisin na Ol Kredit
 
-Long hapsait bilong HaujetZhao/CapsWriter-Offline em MIT; ol patch na skriptim tok long dispela hap tu i MIT ⁇ lukim README.md.
+Upstream HaujetZhao/CapsWriter-Offline em MIT; ol patch na skrip tu i bilong MIT ⁇ lukim README.md.
 
 ---
 

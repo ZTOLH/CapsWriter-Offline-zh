@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle)
+# CapsWriter-Offline na kena itabataba vakavinakataki ni vosa Vakajaina (Ctrl+Space toggle)
 
-Na client source patch plus na Windows supervisor/autostart scripts for HaujetZhao/CapsWriter-Offline v2.6. E sosomitaka na taura-CapsLock-to-talk ena dua na Ctrl+Space switching, ka vakavinakataka na cala ni restart, katubaleka ni console, yali tiko na ivakatakilakila kei na kena sega ni taleitaki na veigagadre.
+Na parasa ni ivurevure ni client plus na Windows vakaitutu/autostart scripts me baleta na HaujetZhao/CapsWriter-Offline v2.6. Replaces hold-CapsLock-to-talk with a Ctrl+Space toggle, and fixes restart failures, console windows, missing cues and unrecovered processes.
 
 ## iTuvatuva
 
-- Ctrl+Space press-to-toggle kei na kena veisemati na modifier+key; sega ni bokoci na taurivaka na ki, ka sega ni tara na vanua
-- Na kena vakacurumi na ivakatakilakila ni vakatekivu/vakavalagi e caka ena ivolanikalou (sega ni gadrevi na iyaya); sega ni vakamatatataki na vosa lala
-- Na enjinia e sega ni vakayagataki ena SenseVoice (na totolo ka donu cake ena CPU, na kena vakacurumi na matavosa); e sega ni vakaleqai na modules kei na protocol
-- E dau dikeva na dauniveilawa e veivagauna: na ituvaki ni kau, BrokenPipe, port 6016, ituvaki ni kena sema, qai restart na tiki cala
-- Era sa tekivu na gone ena CREATE_NO_WINDOW (sega ni dua na katubaleka ni console loaloa); VBS vuni start kei na kena boot autostart
+- Ctrl+Space press-to-toggle with real modifier+key matching; tiko na idola e sega ni bokoca, ka sega ni tarai tu na vanua
+- Synthesized tekivu/tauyavu na ivakatakilakila ni domo e tauyavutaki ena nabavuni (sega ni gadrevi na iyautaukeni); sega ni vakatikori tu na galu-vakacavara ga
+- Na idini ni Default sa veisau ki na SenseVoice (sa totolo ka donu cake ena CPU, tara-e loma na itutu); ivakaraitaki kei na itikotiko ni sega ni tara
+- Na i liuliu ni jeke 4 s: na bulabula ni kau ni iwalewale, BrokenPipe, 6016 ni katubaleka, ituvaki ni isema, ka tekivu tale na tiki sega ni cakacaka
+- Gone tavoci vata kei na CREATE_NO_WINDOW (sega ni dua na katubaleka ni console loaloa); vunitaki VBS startup and optional boot autostart
 
 ## Tekivu totolo
 
-E vakatututaki: lavetaka na [full bundle with model, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), kauta tani mai na draiva ni ivakarau qai cicivaka na `启动语音输入.bat`.
-Tabaka na **Ctrl+Space** ena vanua ni curu me tekivu kina na kena volai, qai tabaka tale me vakadavori kina na itukutuku.
-Na patch ni liga: lavetaka na v2.6 client.zip / server.zip kei na ivakaraitaki ni SenseVoice, ciciva na `git apply patch.diff` ena vuanikau (se lavetaka na `overlay/`), qai lavetaka na zTP2Z ki na vuanikaua ni vakadodonutaki.
-Na gaunisala ni vakatakarakara: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+Vakatututaki: lavetaka na [full bundle with model, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), kauta tani mai na draiva ni ivakarau ka cicivaka na `启动语音输入.bat`.
+Tabaka na **Ctrl+Space** ena dua na vanua ni curu mo tekivu katoni, qai tabaka tale me vakacurumi kina na itukutuku.
+Na kena iwali: extract official v2.6 client.zip / server.zip kei na ivakaraitaki ni SenseVoice, cicivaka na `git apply patch.diff` ena wakana (se lavetaka na `overlay/`), qai lavetaka na zTP2Z ki na wakana ni vakacuruilavo.
+Na sala ni ivakaraitaki: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Na ka e gadrevi
 
-Na Windows kei na v2.6 vakailesilesi/server vaka kina na SenseVoice-Small-ONNX (~414 MB, lavetaki mai na kena i vakatagedegede ni toso, e sega ni okati eke).
+Windows vata kei na v2.6 vakailesilesi client/server plus SenseVoice-Lalai-ONNX ivakaraitaki (~414 MB, lavetaki mai upstream releases, sega ni okati eke).
 
 ## iVakamacala
 
-- Na ivakaraitaki kei na executables e sega ni tiko ena repo oqo ⁇ ga na ivurevure ni patches kei na script (e vica na tini na KB).
-- Na vakavinakataki ni toso e dau overwritten na veisau ni overlay ka gadrevi kina na patching tale; Ctrl+Space sa maroroi, re-mapped ena shortcuts `config_client.py` (me kena ivakaraitaki F9, Alt+Q).
+- Na ivakaraitaki kei na executables e sega ni tiko ena repo oqo ⁇ walega na ivurevure patches kei na scripts (e vica na drau na KB).
+- Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (eg F9, Alt+Q). Na vakavoui ni mua e na veisautaka na veisau ni overlay ka gadrevi kina na kena vakavinakataki tale.
 
 ## Laivani & iTaukei
 
-Upstream HaujetZhao/CapsWriter-Offline e MIT; patches kei na script eke era talega MIT ⁇ raica README.md.
+Upstream HaujetZhao/CapsWriter-Offline e MIT; patches kei na scripts eke era talega MIT ⁇ raica na README.md.
 
 ---
 

@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Чыңгыз
+#  ⁇ CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle) ⁇ 
 
-Клиенттиң чидиг-чепсектиг сыныы база Windows'туң контроль/автозапуск скриптилери HaujetZhao/CapsWriter-Offline v2.6. Hold-CapsLock-to-talk-тываанны Ctrl+Space тогалга-биле солуттунар, болгаш катап эгелээни чок болуушкуннарны, консольдун терезелерин, чок болган чуулдерин болгаш каап каан процесстерни быжыглаар
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ 🏻 ⁇ ♂️ ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼 ♂️ ⁇ ♀️ ⁇ ♀️
 
 ## Функциялар
 
-- Ctrl+Space түрегеш, шын модификатору-биле холбашкан клавишаларны тодаар; клавишаны туткаш, доостурбас, а Space-ке улуг сөстер хамаарышпас
-- Синтезтиг эгелеп/остарткан аудио чээлилери кодта тургустунуп келген (аппаратура херек чок); пунктуация-биле холбаазырадыр үннерни киирбес
-- Дефильдиг двигатель SenseVoice-ке шилчиткен (чыгаашкынныг болгаш CPU-ге шынар, чамдык пунктуация); модельдер база протоколдар кол чок
-- Супервайзер 4 сек дургузунда хынаар: процесстиң чажыды, BrokenPipe, порт 6016, харылзаа байдалы, база чок болган кезээн катап эгелей бээр
-- Чадаан CREATE_NO_WINDOW-биле эгелей бээр (кара консоль терезелери чок); VBS-ти ажыдар болгаш, дилеп турар болза, автоматтыг эгелээн
+-  ⁇ Ctrl+Space-press-to-toggle with real modifier+key matching; holding the key does not cancel, and plain Space is unaffected. Ctrl + Space-press- to toggle with real modifiers+key matches; holding the Key does not cancel and plain space is unaffected.
+-  ⁇ Synthesized start/stop audio cues generated in code (no assets needed); punctuation-only silence is not inserted
+-  ⁇ ️ ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
+-  ⁇ ️ Children launched with CREATE_NO_WINDOW (no black console windows); hidden VBS startup and optional boot autostart
 
 ## Шынжыры-биле эгелей бээр
 
-Бодуңну дүктүг: [full bundle with model, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip)-ни дужаап ап, системаның дискиниң сыртынга чыып алгаш, `启动语音输入.bat`-ни чоруптааш.
-**Ctrl+SpaceZTPBz деп үнген черде чыпшыргаш, бижиттинген сөстү киирер.
-2013 чылдың декабрьда, ZTE компаниязы ZTE Axon M (ZTE-Axon) база ZTE Nubia Z9 (Zte Nubia X) деп эки турачы телефоннарны үндүрген.
-РФ сугазының коду — 0802.
+ ⁇ ⁇ ⁇: download the [full bundle with model, 553 MB]{\displaystyle \mathrm {ZTP} 0Z}, extract outside the system drive and run `启动语音输入.bat`.
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+ ⁇ ️ Manual patch: extract official v2.6 client.zip / server.zip and the SenseVoice model, run `git apply patch.diff` in the root (or copy `overlay/`), then copy `scripts/` to the install root.
+ ⁇ Modelo: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`
 
 ## Негелделер
 
-2013 чылдың январь 1-де, Windows Phone 7.5 база 8.0 (Windows Mobile) версиялары үнген, а ол үеден бээр Android 4.4 KitKat база 5.0 Lollipop деп номчаан.
+ ⁇ Windows with official v2.6 client/server plus SenseVoice-Small-ONNX model (~414 MB, downloaded from upstream releases, not included here).
 
 ## _Чаа
 
-- Бодуңну деңзизинге чедирип, ону 10-га чарып кааптар (мындан аңгыда, бир дугаарында база ийи катап).
-- Бодуң үнүштери-биле, ол амгы үеде «Ctrl+Alt+Del» деп слогтарны ажыглап турар (амгы үеде Ctrl+Shift+D) база «F9» деп клавишаларны ажыглаар.
+-  ⁇ Only source patches and scripts (a few dozen KB).
+-  ⁇ ️ Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Лицензия
 
-Уругларга чаңчылчаан чугаа-домак, бижимел болгаш үннүг номчулганы өөредир.
+ ⁇ Upstream HaujetZhao/CapsWriter-Offline is MIT; patches and scripts here are also MIT ⁇ see README.md.
 
 ---
 

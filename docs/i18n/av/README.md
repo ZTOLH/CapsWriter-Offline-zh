@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# КитайскIа грамматика
+#  ⁇ CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle) ⁇ 
 
-Клиенталъул гIуцIи-чIварал ва Windows-алъул хIалтIизе байбихьаралдаса/автозапускалъул скриптазул ивкIа HaujetZhao/CapsWriter-Offline v2.6. ЦIех-рех гьабулев-CapsLock-хIисабалда Ctrl+Space тIагIин, ва хиса-басиял, консолалъул террасаби, гьечIел сигналалги ва босичIого рукIарал процессал.
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ 🏻 ⁇ ♂️ ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼 ♂️ ⁇ ♀️ ⁇ ♀️
 
 ## ФункцIиял
 
-- Ctrl+Пробел-тIаде цIалун, релълъарал модификаторал+клавишигун; клавиша тIубазабизе бажаруларо ва Просторалде гьеб таъсир гьабичIо
-- Синтезированные начало/конец аудио-сигналы, созданные в коде (нет нужных активов); только пунктуация - молчание не включено
-- SenseVoice-алде щун буго предпочтительный мотор (цеца цIикIкIун ва лъикIаб, гIуцIараб пунктуация); моделал ва протоколал рукIинчIо
-- Супервайзер проверяет каждые 4 с: процесс дерева здоровья, BrokenPipe, порт 6016, состояние соединения и возобновляет неудачную часть
-- CREATE_NO_WINDOW (кIалго консольалъул тIербищ)-гун рагьараб цIар; бичун VBS-алъ байбихьи ва ихтиёрияб букIинабиялъул автоматикияб байбихьул
+-  ⁇ Ctrl+Space-press-to-toggle with real modifier+key matching; holding the key does not cancel, and plain Space is unaffected. Ctrl + Space-press- to toggle with real modifiers+key matches; holding the Key does not cancel and plain space is unaffected.
+-  ⁇ Synthesized start/stop audio cues generated in code (no assets needed); punctuation-only silence is not inserted
+-  ⁇ ️ ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
+-  ⁇ ️ Children launched with CREATE_NO_WINDOW (no black console windows); hidden VBS startup and optional boot autostart
 
 ## ЦIикIкIун байбихьи
 
-Рекъараб: лъуна [цIияб моделалъул бутlа, 553 Мб](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), системаялъул дискалдаса нахъе бахъана ва `启动语音输入.bat` тIобитIана.
-**Ctrl+SpaceZTPBz яги щибго бичIчIи-гIуцIиялъул бакIалда ц1алун, хадуб текст щугоялъе цо нухалъ гьабизе ккола.
-2014 соналъул 30 июналда, « Синтез» абураб программаялъул бетIерлъун вукIана Сергей Смирнов.
-Модель: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+ ⁇ ⁇ ⁇: download the [full bundle with model, 553 MB]{\displaystyle \mathrm {ZTP} 0Z}, extract outside the system drive and run `启动语音输入.bat`.
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+ ⁇ ️ Manual patch: extract official v2.6 client.zip / server.zip and the SenseVoice model, run `git apply patch.diff` in the root (or copy `overlay/`), then copy `scripts/` to the install root.
+ ⁇ Modelo: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`
 
 ## Требования
 
-Windows 2.6 клиент/сервергун ва SenseVoice-Small-ONNX моделалъулъ (~414 MB, тIаде босараб бетIергьабазул версияздасан, гьеб буго).
+ ⁇ Windows with official v2.6 client/server plus SenseVoice-Small-ONNX model (~414 MB, downloaded from upstream releases, not included here).
 
 ## Нужные заметки
 
-- Модель ва executables гьечIо гьеб репо-да - цо-цо копиялазул гIуцIаби (кIиго-лъабго десятка KB).
-- .
+-  ⁇ Only source patches and scripts (a few dozen KB).
+-  ⁇ ️ Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Лицензиял ва сертификациял
 
-Upstream HaujetZhao/CapsWriter-Offline буго MIT; гьеб программаялъул яги тIаде босараб кодги руго MIT — кIалъазе README.md.
+ ⁇ Upstream HaujetZhao/CapsWriter-Offline is MIT; patches and scripts here are also MIT ⁇ see README.md.
 
 ---
 
