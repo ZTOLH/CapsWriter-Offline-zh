@@ -25,12 +25,12 @@ Windows hamwe na v2.6 umukiriya / seriveri yemewe wongeyeho SenseVoice-Small-ONN
 
 ## Ibimenyetso
 
-- Imideli n'ibishobora gukorwa ntabwo biri muri iyi repo ⁇ gusa ibisubizo by'isoko na script (ibice bike bya KB).
+- Abanyamideli nibikorwa ntibiri muri iyi repo - gusa inkomoko yinkomoko ninyandiko (bike KB).
 - Ibikorwa byo kuzamura byandika hejuru yimpinduka zo gusimbuza kandi bisaba kongera gukosora; Ctrl + Ahantu hihariye, bisubireho muburyo bugufi bwa `config_client.py` (urugero: F9, Alt + Q).
 
 ## Imirimo y'ubucuruzi
 
-HaujetZhao/CapsWriter-Offline yo hejuru ni MIT; ibyuzi na script hano nabyo ni MIT ⁇ reba README.md.
+Hejuru HaujetZhao / CapsWriter-Offline ni MIT; ibipapuro ninyandiko hano nabyo ni MIT - reba README.md.
 
 ---
 

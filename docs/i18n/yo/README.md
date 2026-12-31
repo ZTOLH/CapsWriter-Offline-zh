@@ -25,12 +25,12 @@ Windows pẹlu osise v2.6 onibara / olupin plus SenseVoice-Small-ONNX awoṣe (~
 
 ## Àwọn àlàyé
 
-- Awọn awoṣe ati awọn ti nṣiṣẹ ko wa ninu repo yii ⁇ nikan awọn abulẹ orisun ati awọn iwe afọwọkọ (diẹ ninu awọn mejila KB).
+- Awọn awoṣe ati awọn adaṣe ko si ninu repo yii - awọn abulẹ orisun ati awọn iwe afọwọkọ nikan (KB mejila mejila).
 - Awọn igbesoke ti o wa ni oke ṣe atunṣe awọn ayipada overlay ati beere fun atunṣe; Ctrl + Space ti wa ni ipamọ, tun-ṣafihan rẹ ni awọn ọna abuja `config_client.py` (fun apẹẹrẹ F9, Alt + Q).
 
 ## Ètò àti Àǹfààní
 
-Upstream HaujetZhao/CapsWriter-Offline jẹ MIT; awọn abulẹ ati awọn iwe afọwọkọ nibi tun jẹ MIT ⁇ wo README.md.
+Upstream HaujetZhao/CapsWriter-Aisinipo jẹ MIT; awọn abulẹ ati awọn iwe afọwọkọ nibi tun jẹ MIT — wo README.md.
 
 ---
 

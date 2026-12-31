@@ -25,12 +25,12 @@ Iifestile ezinomthengi / iseva esemthethweni ye-2.6 kunye nemodeli ye-SenseVoice
 
 ## Amanqaku
 
-- Iimodeli kunye nezinto ezinokuqhutywa azikho kule repo ⁇ kuphela iipatches zomthombo kunye nezikripthi (i-KB ezimbalwa).
+- Iimodeli nezinto eziphunyeziweyo azikho kule repo — kuphela iipetshi zentsusa kunye nezikripti (ishumi elinesibini le-KB).
 - Ukuphuculwa kwezinto eziphezulu kubhala ngaphezulu iinguqu ze-overlay kwaye zifuna ukuphinda zilungiswe; I-Ctrl + Isithuba igcinwe, yiphinde uyibeke kwiindlela ezimfutshane ze-`config_client.py` (umz F9, Alt + Q).
 
 ## Iilayisensi & iikhredithi
 
-Upstream HaujetZhao/CapsWriter-Offline yiMIT; iipatches kunye nezikripthi apha nazo ziMIT ⁇ jonga README.md.
+Phezulu kweHaujetZhao/CapsWriter-Offline yiMIT; amaphetshana kunye nezikripthi apha nazo ziyi-MIT - bona README.md.
 
 ---
 

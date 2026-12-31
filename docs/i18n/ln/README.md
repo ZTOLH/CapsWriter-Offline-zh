@@ -16,7 +16,7 @@ Patch ya source client plus ba script ya superviseur/autostart ya Windows mpo na
 
 Esengeli: kotia na internet [liboke mobimba ya modɛlɛ, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), kobimisa yango na disque ya système mpe kosala `启动语音输入.bat`.
 Batela **Ctrl+Space** na esika nyonso ya kotia mpo na kobanda kokoma, mpe na nsima tia lisusu mpo na kotia makomi.
-Patch ya mandala: kobimisa client.zip/server.zip na v2.6 mpe modele SenseVoice, kokimisa `git apply patch.diff` na liziba (to kopanza `overlay/`), bongo kopanza ZPT2Z na libenga ya botongi.
+Patch manuel: extraire officielle v2.6 client.zip / server.zip na modèle SenseVoice, tambuisa `git apply patch.diff` na root (to copier `overlay/`), sima copier `scripts/` na root ya install.
 Nzela ya modèle: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Masɛngami
@@ -25,12 +25,12 @@ Windows na client/serveur v2.6 plus SenseVoice-Small-ONNX model (~414 MB, ekitis
 
 ## Ba notes
 
-- Ba modèles mpe ba executables ezali na kati ya repo oyo te ⁇ kaka ba patches ya source mpe ba scripts (ba dozenes ya KB).
+- Ba modèles na ba exécutables ezali na repo oyo te — kaka ba patches ya source na ba scripts (mwa douzaines ya KB).
 - Kobongisa ya likolo ekomi na likolo ya mbongwana ya kotia mpe esengi kosembola; Ctrl+Esika ezali kobombama, komeka yango lisusu na ba nzela mikuse `config_client.py` (na ndakisa F9, Alt+Q).
 
 ## Licence & Credits
 
-HaujetZhao/CapsWriter-Offline ezali MIT; ba patches mpe ba scripts oyo ezali awa ezali mpe MIT ⁇ tala README.md.
+HaujetZhao/CapsWriter-Offline ezali MIT; ba patches na ba scripts awa ezali pe MIT — tala README.md.
 
 ---
 

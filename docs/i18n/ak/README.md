@@ -25,12 +25,12 @@ Windows a ne official v2.6 client/server plus SenseVoice-Small-ONNX model (~414 
 
 ## Nkrataa ahodoɔ a etwa sɛ yɛhyehyɛ
 
-- Model ne executable nni repo yi mu ⁇ source patches ne scripts (kekae bi a ɛyɛ KB).
+- Models ne executables nni saa repo yi mu — source patches ne scripts nkutoo (KB dumien kakraa bi).
 - Upstream upgrades overwrite overlay changes na ɛhia sɛ wɔsan yɛ patching; Ctrl+Space no yɛ reserved, reset it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Adwumayɛ ho agyinatuo ne nkontaabu
 
-Upstream HaujetZhao/CapsWriter-Offline yɛ MIT; patches ne scripts wɔ ha nso yɛ MIT ⁇ hwɛ README.md.
+Upstream HaugetZhao/CapsWriter-Offline ne MIT; patches ne scripts a ɛwɔ ha nso yɛ MIT — hwɛ README.md.
 
 ---
 

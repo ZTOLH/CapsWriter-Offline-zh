@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle) ⁇ 
+# & IэщIагъэлIхэр
 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ 🏻 ⁇ ♂️ ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼 ♂️ ⁇ ♀️ ⁇ ♀️
+IэIуэрыIуатэр
 
 ## Iэмалхэр
 
--  ⁇ Ctrl+Space-press-to-toggle with real modifier+key matching; holding the key does not cancel, and plain Space is unaffected. Ctrl + Space-press- to toggle with real modifiers+key matches; holding the Key does not cancel and plain space is unaffected.
--  ⁇ Synthesized start/stop audio cues generated in code (no assets needed); punctuation-only silence is not inserted
--  ⁇ ️ ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
--  ⁇ ️ Children launched with CREATE_NO_WINDOW (no black console windows); hidden VBS startup and optional boot autostart
+- Ctrl+Спейс-тIу щIыувэн папщIэ шынагъуэншэ кэшым и теплъэм; текIыр пхауэ щытми, ар къищтэркъым икIи мывэм щыIэ Спейсыр зэрыхэтыртэкъым
+- Синтезированнэ ужькIэ/щIэкIыурэ аудио куэхэр ягъэкIуэкIа (пыщIэныгъэхэр щымыхъу); щIэс-къэпсапIэм и тыншыгъэр къыдохьэ
+- Iэмал имыIэу езгъэкIуэкIыр SenseVoice-м (иужькIэ нэхъ мащIэщ икIи нэхъыбэу цПУ-м и щыхьэт техъуэ, зи лъабжьэ пунктуацIэр); моделхэр икIа протоколыр щыIэкъым
+- Supervisor 4 s-кIэ зыхищIыкI: IэщIагъэлIым и щIы сыту щытыр, BrokenPipe, порт 6016, зэхыхьэм я щыIэр, икIи къимыгъанэу къыдыхэта лъэныкъуэр иригъэжьэн хуейщ
+- IэщIагъэлIхэр щагъэхьэзырыр CREATE_NO_WINDOW-кIэ (къэпсапIэм и фIыцIэхэр ямыIэу); VBS-м щызыухым и пэжщ, икIи зыхищIэн хуейр автозапуск
 
 ## ПIалъэ кIэщIым и щыхьэт
 
- ⁇ ⁇ ⁇: download the [full bundle with model, 553 MB]{\displaystyle \mathrm {ZTP} 0Z}, extract outside the system drive and run `启动语音输入.bat`.
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
- ⁇ ️ Manual patch: extract official v2.6 client.zip / server.zip and the SenseVoice model, run `git apply patch.diff` in the root (or copy `overlay/`), then copy `scripts/` to the install root.
- ⁇ Modelo: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`
+Рекомендуемо: здынэсын [фIы дыдэу иIэ Iэмал, 553 MB] (https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), зыбгъэкIын системэм щыщ драйверым икIи екIуэкIын `启动语音输入.bat`.
+Тхыдэ
+IэщIагъэлIым и пэк: зыхагъэкIыу v2.6 цIыхум и официальнэ zip / сервер.zip икIи SenseVoice-м и моде `git apply patch.diff` ль, екIуэкI в root (щIыдэ `overlay/` копировать ), а зате `scripts/` м копировать к установке root.
+Модель: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Iэмалхэр
 
- ⁇ Windows with official v2.6 client/server plus SenseVoice-Small-ONNX model (~414 MB, downloaded from upstream releases, not included here).
+Windows-р и официальнэ v2.6 клиент/сервер плюс SenseVoice-Small-ONNX модель (~414 MB, здытеувэжауэ уэпысэкIа релизхэм я дежкIэ, абы хэткъым).
 
 ## НэхъыщIэ
 
--  ⁇ Only source patches and scripts (a few dozen KB).
--  ⁇ ️ Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
+- МодэIуэхэр икIи екIуэкIхэр аркъым мы репо-м — зыужьыхыпщIэхэм икIа шрифтхэм яIэщ (кIуэцIрэ дакъикъэ бжыгъэ).
+- IэщIагъэлIхэм я ужькIэ щыхьэт техъуэхэр ихъумэжынущ ухуэныгъэу щытар икIи пыщIэн хуейщ; Ctrl+Space-р къагъэсэбэп, ремапирейт `config_client.py` шорткодхэм (е.г. F9, Alt+Q).
 
 ## Лицензэ & Iуэхутхьэбзэхэр
 
- ⁇ Upstream HaujetZhao/CapsWriter-Offline is MIT; patches and scripts here are also MIT ⁇ see README.md.
+IэщIагъэлIым и ужькIэ HaujetZhao/CapsWriter-Offline — MIT; мыбдежым щылажьэхэр, щIыпIэхэр, скриптырхэр — README.md.
 
 ---
 

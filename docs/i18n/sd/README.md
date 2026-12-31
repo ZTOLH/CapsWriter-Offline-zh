@@ -25,12 +25,12 @@ HaujetZhao/CapsWriter-Offline v2.6 لاءِ ڪلائنٽ سورس پيچ پلس 
 
 ## نوٽ
 
-- ماڊل ۽ ايگزيڪيوٽبل هن ريپو ۾ نه آهن ⁇ صرف سورس پيچز ۽ اسڪرپٽ (ڪجهه درجن KB).
+- ماڊل ۽ ايگزيڪيوٽبل هن ريپو ۾ نه آهن صرف سورس پيچز ۽ اسڪرپٽ (ڪجهه درجن KB).
 - اپ اسٽريم اپ گريڊ اوور لائي تبديلين کي ختم ڪري ٿو ۽ ٻيهر پيچ ڪرڻ جي ضرورت آهي. Ctrl+Space محفوظ آهي ، ان کي `config_client.py` شارٽ ڪٽس ۾ ريمپ ڪريو (مثال طور F9 ، Alt+Q).
 
 ## لائسنس ۽ ڪريڊٽ
 
-Upstream HaujetZhao/CapsWriter-Offline MIT آهي؛ هتي پيچ ۽ اسڪرپٽ پڻ MIT آهن ⁇ README.md ڏسو.
+Upstream HaujetZhao/CapsWriter-Offline MIT آهي؛ هتي پيچ ۽ اسڪرپٽ پڻ MIT آهن README.md ڏسو.
 
 ---
 

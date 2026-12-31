@@ -25,12 +25,12 @@ Windows bi fermî v2.6 muwekîl / server plus modela SenseVoice-Small-ONNX (~ 41
 
 ## Notên
 
-- Model û executables ne di vê repo ⁇ tenê source patches û script (yek çend dehan KB) in.
+- Model û executables ne di vê repo tenê source patches û script (yek çend dehan KB) in.
 - Upstream upgrades overwrite guhertinên overlay û pêwîstî bi re-patching; Ctrl + Space hatiye terxan kirin, ew li shortcuts `config_client.py` remap (wek F9, Alt + Q).
 
 ## License & Credits
 
-Upstream HaujetZhao / CapsWriter-Offline MIT e; patch û nivîsên li vir jî MIT in ⁇ bibînin README.md.
+Upstream HaujetZhao / CapsWriter-Offline MIT e; patch û nivîsên li vir jî MIT in bibînin README.md.
 
 ---
 

@@ -25,12 +25,12 @@ Pupuni ma aloaia v2.6 kalani / faigaluega faaopoopo SenseVoice-Laiti-ONNX faatai
 
 ## Faʻamatalaga
 
-- Faataitaiga ma executables e le o i lenei repo ⁇ na puna patches ma tusitusiga (a nai tasene KB).
+- Faataitaiga ma executables e le o i lenei repo na puna patches ma tusitusiga (a nai tasene KB).
 - Upstream faaleleia overwrite suiga overlay ma manaomia toe patching; ua taofia Ctrl + Space, remap ai i auala 'alo `config_client.py` (eg F9, Alt + Q).
 
 ## Laisene & Faaunetupe
 
-Upstream HaujetZhao/CapsWriter-Offline o MIT; patches ma tusitusiga iinei e MIT foi ⁇ vaʻai README.md.
+Upstream HaujetZhao/CapsWriter-Offline o MIT; patches ma tusitusiga iinei e MIT foi vaʻai README.md.
 
 ---
 

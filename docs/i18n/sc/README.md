@@ -16,7 +16,7 @@ Patch de orìgine cliente prus iscriptas de supervisione/autostart de Windows pr
 
 Recomandat: iscarrigare su [bundle cumpletu cun modellu, 553 MB] https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), estràere dae s'impitadore de sistema e esecutare `启动语音输入.bat`.
 Premere **Ctrl+Space** in cale si siat campu de intrada pro cumintzare a registrare, e a pustis torrare a imprime·lu pro insertare su testu.
-Patch manuale: estràere client.zip / server.zip ufitziale v2.6 e su mollu SenseVoice, esecutare `git apply patch.diff` in sa raighina (o copiare `overlay/`), a pustis copiare ZPT2Z in sa root de installazione.
+Patch manuale: estrai su client.zip / server.zip ufitziale e su modellu SenseVoice, esecutare i `git apply patch.diff` n sa raíz (o copiare ), a p `overlay/` ustis copiare ZTF2Z `scripts/` in sa radixa de installazione.
 Modellu de ruta: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Requisitos
@@ -25,12 +25,12 @@ Windows cun client/server v2.6 ufitziale prus modellu SenseVoice-Small-ONNX (~41
 
 ## Notas
 
-- Sos modellos e sos esecutibles non sunt in custu repositoriu ⁇ solu sas curas de orìgine e iscriptos (unas chidas de KB).
+- Sos modellos e sos esecutibles non sunt in custu repositoriu solu sas curas de orìgine e iscriptos (unas chidas de KB).
 - Sas modìficas a monte annuntziant sos cambiamentos de superpètzia e rechedent unu parche nou; Ctrl+Space est riservadu, mudende·lu in sas trastos curtzos `config_client.py` (pro esèmpiu F9, Alt+Q).
 
 ## Licèntzia e creditos
 
-Upstream HaujetZhao/CapsWriter-Offline est MIT; is patch e is scripts aici funt puru MIT ⁇ bidda README.md.
+Upstream HaujetZhao/CapsWriter-Offline est MIT; is patch e is scripts aici funt puru MIT bidda README.md.
 
 ---
 

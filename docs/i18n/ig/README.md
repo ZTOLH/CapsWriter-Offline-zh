@@ -25,12 +25,12 @@ Windows na onye ọrụ v2.6 ahịa / ihe nkesa tinyere SenseVoice-Small-ONNX nl
 
 ## Ihe odide
 
-- Ụdị na ndị a na-agba ọsọ adịghị n'ime ụlọ ahịa a ⁇ naanị isi iyi patches na scripts (ọtụtụ iri na abuo KB).
+- Ụdị na ndị a na-agba ọsọ adịghị n'ime ụlọ ahịa a naanị isi iyi patches na scripts (ọtụtụ iri na abuo KB).
 - Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space bụ ihe echekwara, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Akwụkwọ ikike & Ebe E Si Nweta
 
-Upstream HaujetZhao/CapsWriter-Offline bụ MIT; patches na scripts ebe a bụkwa MIT ⁇ lee README.md.
+Upstream HaujetZhao/CapsWriter-Offline bụ MIT; patches na scripts ebe a bụkwa MIT lee README.md.
 
 ---
 

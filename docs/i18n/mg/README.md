@@ -25,12 +25,12 @@ Windows miaraka amin'ny mpanjifa / mpizara ofisialy v2.6 miampy modely SenseVoic
 
 ## Fanamarihana
 
-- Tsy ao anatin'ity tahiry ity ny modely sy ny rindrambaiko azo tanterahina ⁇ ny patch sy script loharano ihany (ambany am-polony KB).
+- Ny modely sy ny executable dia tsy ao anatin'ity repo ity - fametahana loharano sy script fotsiny (KB ampolony vitsivitsy).
 - Ny fanavaozana ambony dia manoratra ny fiovan'ny overlay ary mitaky fanamboarana indray; Ctrl + Space no voatokana, mamerina azy amin'ny hitsin-dàlana `config_client.py` (ohatra F9, Alt + Q).
 
 ## Fahazoan-dàlana sy trosa
 
-Upstream HaujetZhao/CapsWriter-Offline dia MIT; ny patch sy script eto koa dia MIT ⁇ jereo README.md.
+Upstream HaujetZhao/CapsWriter-Offline dia MIT; patch sy script eto koa dia MIT — jereo README.md.
 
 ---
 

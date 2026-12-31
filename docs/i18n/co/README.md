@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle) ⁇ 
+# CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle)
 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ 🏻 ⁇ ♂️ ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼 ♂️ ⁇ ♀️ ⁇ ♀️
+Patch di fonte di u cliente più script di supervisore di Windows / autostart per HaujetZhao / CapsWriter-Offline v2.6. Sustituisce hold-CapsLock-to-talk cun Ctrl+Space toggle, è corregge i fallimenti di riavvia, Windows di console, cues mancanti è prucessi micca recuperati.
 
 ## Carattiristichi
 
--  ⁇ Ctrl+Space-press-to-toggle with real modifier+key matching; holding the key does not cancel, and plain Space is unaffected. Ctrl + Space-press- to toggle with real modifiers+key matches; holding the Key does not cancel and plain space is unaffected.
--  ⁇ Synthesized start/stop audio cues generated in code (no assets needed); punctuation-only silence is not inserted
--  ⁇ ️ ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
--  ⁇ ️ Children launched with CREATE_NO_WINDOW (no black console windows); hidden VBS startup and optional boot autostart
+- Ctrl+Space press-to-toggle cù modificatore reale + corrispondenza di chjave; tenendu a chjave ùn annulla, è u spaziu pianu ùn hè micca affettatu
+- Cues audio sintetizzati di start/stop generati in codice (nessun attivu necessariu); u silenziu di puntuazione solu ùn hè micca inseritu
+- U mutore predeterminatu hà cambiatu à SenseVoice (più veloce è più precisu nantu à CPU, puntuazione integrata); mudelli è protocolu intatti
+- U supervisore verifica ogni 4 s: a salute di l'arburu di prucessu, BrokenPipe, u portu 6016, u statu di cunnessione, è riavvia a parte falluta
+- I zitelli lanciati cù CREATE_NO_WINDOW (senza Windows console nera); avviu VBS nascostu è autostart opzionale
 
 ## Avviu rapidu
 
- ⁇ ⁇ ⁇: download the [full bundle with model, 553 MB]{\displaystyle \mathrm {ZTP} 0Z}, extract outside the system drive and run `启动语音输入.bat`.
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
- ⁇ ️ Manual patch: extract official v2.6 client.zip / server.zip and the SenseVoice model, run `git apply patch.diff` in the root (or copy `overlay/`), then copy `scripts/` to the install root.
- ⁇ Modelo: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`
+Cunsigliu: scaricate u [bundle cumpletu cù mudellu, 553 MB] (https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), estrae fora di l'unità di u sistema è eseguite `启动语音输入.bat`.
+Press **Ctrl+Space** in ogni campu di input per inizià a registrazione, dopu appughjà novu per inserisce u testu.
+Patch manuale: estrae u cliente ufficiale v2.6 client.zip / server.zip è u mudellu SenseVoice, eseguite `git apply patch.diff` in a radica (o copiate `overlay/`), poi copiate `scripts/` à a radica di installazione.
+Percorsu mudellu: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Riquisiti
 
- ⁇ Windows with official v2.6 client/server plus SenseVoice-Small-ONNX model (~414 MB, downloaded from upstream releases, not included here).
+Windows cù u cliente / server ufficiale v2.6 più u mudellu SenseVoice-Small-ONNX (~ 414 MB, scaricatu da versioni upstream, micca inclusu quì).
 
 ## Note
 
--  ⁇ Only source patches and scripts (a few dozen KB).
--  ⁇ ️ Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
+- I mudelli è eseguibili ùn sò micca in questu repo - solu patch di fonte è scripts (pochi decine di KB).
+- L'aghjurnamenti upstream sovrascrivenu i cambiamenti di sovrapposizione è necessitanu ri-patching; Ctrl+Space hè riservatu, rimappà in i shortcuts `config_client.py` (per esempiu, F9, Alt+Q).
 
 ## Licenza e crediti
 
- ⁇ Upstream HaujetZhao/CapsWriter-Offline is MIT; patches and scripts here are also MIT ⁇ see README.md.
+Upstream HaujetZhao/CapsWriter-Offline hè MIT; patches è script quì sò ancu MIT - vede README.md.
 
 ---
 

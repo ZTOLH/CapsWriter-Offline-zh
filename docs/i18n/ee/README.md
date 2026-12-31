@@ -16,7 +16,7 @@ Client source patch plus Windows supervisor/autostart scripts for HaujetZhao/Cap
 
 Akɔfa: download the [full bundle with model, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), ɖe wo le system drive la me eye nàtsɔ `启动语音输入.bat` awɔ dɔe.
 Zi **Ctrl+Space** dzi le nuŋɔŋlɔ ƒe akpa ɖesiaɖe me be nàdze nuŋlɔɖi gɔme, eye gaƒo edzi ake ne nàde ŋɔŋlɔa.
-Asitɔtrɔ le asitelefon ŋu: ɖe asi tso client.zip / server.zip ƒe v2.6 kple SenseVoice model la me, zã `git apply patch.diff` le root (alo gbugbɔ ŋlɔ `overlay/`), eyome gbugbɔ ŋlɔ zTP2Z yi install root me.
+Asinuŋɔŋlɔgbalẽ: ɖe client.zip / server.zip ƒe version 2.6 si nye asinuŋɔŋlɔdzesi la kple SenseVoice ƒe kpɔɖeŋua, do `git apply patch.diff` le ke me (alo kɔ `overlay/`), eye nàɖe `scripts/` ɖe ke me.
 Mɔ si dzi woato awɔ ɖoɖo: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Ele be woawɔ nu
@@ -25,12 +25,12 @@ Windows kple v2.6 client/server plus SenseVoice-Small-ONNX model (~414 MB, downl
 
 ## Ŋɔŋlɔwo
 
-- Models kple executables mele repo sia me o ⁇ source patches kple scriptwo koe le eme (gbadzɛ ʋɛ aɖewo).
+- Nu siwo wotsɔ wɔa dɔ le nu siawo me la menye mɔ̃wo kple nuŋɔŋlɔdzesi siwo dzi woato (GB akpe ʋɛ aɖewo) koe le repo sia me o.
 - Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space nye esi wodzra ɖo ɖi, woɖɔe ɖo le `config_client.py` shortcuts (le kpɔɖeŋu me F9, Alt+Q).
 
 ## Mɔɖeɖe & Gaɖenɔnɔ
 
-Upstream HaujetZhao/CapsWriter-Offline nye MIT; patches kple scriptwo le afi sia hã nye MIT ⁇ kpɔ README.md.
+Dzigbe HaugetZhao/CapsWriter-Offline nye MIT; patches kple scripts le afisia hã nye MIT — kpɔ README.md.
 
 ---
 

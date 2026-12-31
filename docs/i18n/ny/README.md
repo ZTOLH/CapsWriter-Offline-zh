@@ -16,7 +16,7 @@ Ndondomeko ya kasitomala ndi mawindo a Windows supervisor / autostart kwa Haujet
 
 Analimbikitsa: download [zonse phukusi ndi chitsanzo, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), wachotsa kunja dongosolo pagalimoto ndi kuthamanga `启动语音输入.bat`.
 Dinani **Ctrl+Space** m'munda uliwonse wa zolowetsa kuti muyambe kujambula, kenaka dinani kachiwiri kuti muike mawuwo.
-Buku chigamba: kuchotsa boma v2.6 client.zip / server.zip ndi SenseVoice chitsanzo, kuthamanga `git apply patch.diff` muzu (kapena kukopera `overlay/`), ndiye kukopera ZPT2Z ku kukhazikitsa muzu.
+Chigamba chamanja: chotsani v2.6 client.zip / server.zip ndi mtundu wa SenseVoice, yendetsani `git apply patch.diff` muzu (kapena koperani `overlay/`), kenako koperani `scripts/` ku mizu yoyika.
 Njira ya chitsanzo: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Zofunika
@@ -25,12 +25,12 @@ Mawindo ndi boma v2.6 kasitomala / Seva kuphatikiza SenseVoice-Small-ONNX chitsa
 
 ## Zosonyeza
 
-- Zitsanzo ndi executables si mu repo izi ⁇ gwero okha yamawangamawanga ndi zolemba (mazana angapo KB).
+- Zitsanzo ndi zoyeserera sizili mu repo iyi - zigamba ndi zolemba zokha (KB zingapo).
 - Upstream kukweza overwrite kusintha overlay ndi amafuna re-patching; Ctrl + Space ali osungidwa, remap mu `config_client.py` shortcuts (mwachitsanzo F9, Alt + Q).
 
 ## Chilolezo & Zopatsidwa
 
-Upstream HaujetZhao / CapsWriter-Offline ndi MIT; Zojambula ndi zolemba pano ndizonso MIT ⁇ onani README.md.
+Upstream HaujetZhao / CapsWriter-Offline ndi MIT; Zojambula ndi zolemba pano ndizonso MIT onani README.md.
 
 ---
 

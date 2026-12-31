@@ -16,7 +16,7 @@ Client mohloding patch mmoho le Windows mookameli / autostart mengolo bakeng sa 
 
 E khothalletsoa: jarolla [sephutheloana se felletseng le mohlala, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), ntša kantle ho drive ea sistimi ebe u tsamaisa `启动语音输入.bat`.
 Tlanya **Ctrl+Space** sebakeng leha e le sefe sa ho kenya ho qala ho rekota, ebe u tobetsa hape ho kenya mongolo.
-Ho lokisa ka letsoho: ntša semmuso v2.6 client.zip / server.zip le SenseVoice ea mohlala, tsamaisa `git apply patch.diff` motso (kapa kopitsa `overlay/`), ebe u kopitsa ZPT2Z ho motso oa ho kenya.
+Patch ea letsoho: ntša v2.6 ea semmuso client.zip / server.zip le mohlala oa SenseVoic `git apply patch.diff` e, matha motso (kapa ko `overlay/` pitsa ), ebe u k `scripts/` opitsa ZTF2Z ho kenya motso.
 Tsela ea mohlala: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Litlhoko
@@ -25,12 +25,12 @@ Windows e nang le v2.6 ea semmuso ea bareki / seva hammoho le SenseVoice-Small-O
 
 ## Litokomane
 
-- Mefuta le li-executables ha li teng ka har'a repo ena ⁇ ke li - patch tsa mohloli feela le li - script (tse seng kae tse mashome a KB).
+- Mehlala le lintho tse ka etsoang ha li teng repong ena - ke li-patches tsa mohloli feela le mangolo (li-KB tse 'maloa).
 - Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Laesense & Likoloto
 
-Upstream HaujetZhao/CapsWriter-Offline ke MIT; li-patch le mangolo mona le 'ona ke MIT ⁇ bona README.md.
+Upstream HaujetZhao/CapsWriter-Offline ke MIT; li-patches le lingoloa mona le tsona ke MIT - bona README.md.
 
 ---
 

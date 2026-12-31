@@ -16,7 +16,7 @@ I-patch yomthombo weklayenti kanye nezikripthi zokuphatha / zokuqalisa ngokuzenz
 
 Kunconywa: landa i- [full bundle with model, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), ukhiphe ngaphandle kwe-drive yesistimu bese uqhuba i-`启动语音输入.bat`.
 Cindezela i-**Ctrl+SpaceZTPBz kunoma iyiphi inkambu yokufaka ukuze uqale ukurekhoda, bese uphinda ucinezela ukuze ufake umbhalo.
-I-patch yesandla: khipha i-v2.6 esemthethweni client.zip / server.zip kanye nemodeli ye-SenseVoice, sebenzisa i-`git apply patch.diff` empandeni (noma ukopishe i- `overlay/`), bese ukopisha i- ZPT2Z empandweni yokufaka.
+Isiqeshana sokwenziwa ngesandla: khipha i-v2.6 client.zip / server.zip esemthethweni kanye nemodeli ye-SenseVoice, sebenzisa `git apply patch.diff` empandeni (noma kopisha `overlay/`), bese ukopisha `scripts/` kumsuka wokufaka.
 Indlela yemodeli: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Izidingo
@@ -25,12 +25,12 @@ Amawindi ane-v2.6 esemthethweni yeklayenti / iseva kanye ne-SenseVoice-Small-ONN
 
 ## Amanothi
 
-- Amamodeli nama-executables akuyona kule repo ⁇ kuphela ama-patches nemibhalo yomthombo (ama-KB ambalwa).
+- Amamodeli nokusebenzisekayo awekho kule repo — amapheshi omthombo kuphela nezikripthi (ama-KB ambalwa ambalwa).
 - Ukuthuthukiswa kwe-upstream kubhala ngaphezulu izinguquko ze-overlay futhi kudinga ukuphinda kulungiswe kabusha; I-Ctrl + Isikhala igodliwe, yifake kabusha kuzinqamuleli ze-`config_client.py` (isb. F9, Alt + Q).
 
 ## Amalayisense Nezikweletu
 
-Upstream HaujetZhao / CapsWriter-Offline kuyinto MIT; patches futhi imibhalo lapha nazo MIT ⁇ bheka README.md.
+I-Upstream HaujetZhao/CapsWriter-Offline yi-MIT; amapheshi nemibhalo lapha nakho kuyi-MIT - bona README.md.
 
 ---
 

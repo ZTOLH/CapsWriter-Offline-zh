@@ -25,12 +25,12 @@ Windows ni v2.6 client/server ani SenseVoice-Small-ONNX model (~414 MB, a bɛ s�
 
 ## Fɛɛrɛ min bɛ fɔ
 
-- Modèle ni executables té nin repo la ⁇ patchw ani scriptw dron dé bé (KB dozo damadɔw).
+- Modeliw ni executables tɛ nin repo in kɔnɔ — source patches ni scripts dɔrɔn (KB tan ni damadɔ).
 - Upstream ka yɛlɛmali bɛ overwrite yɛlɛma ani a bɛ mako ɲɛ ka patching kura kɛ; Ctrl+Space bɛ mara, ka a yɛlɛma `config_client.py` sira surumanw la (misali la F9, Alt+Q).
 
 ## Lisiɛnsi ni juruw
 
-Upstream HaujetZhao/CapsWriter-Offline ye MIT ye; patchw ani scriptw fana ye MIT ye ⁇ a filɛ README.md.
+Sanfɛ HaugetZhao/CapsWriter-Offline ye MIT ye; patɔrɔnw ni sɛbɛnni minnu bɛ yan, olu fana ye MIT ye — aw ye README.md lajɛ.
 
 ---
 

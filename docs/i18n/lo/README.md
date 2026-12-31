@@ -25,12 +25,12 @@ Windows ກັບ v2.6 client/server plus SenseVoice-Small-ONNX ແບບ (~414 
 
 ## ບັນທຶກ
 
-- ຮູບແບບແລະ executables ແມ່ນບໍ່ຢູ່ໃນ repo ນີ້ ⁇ ພຽງແຕ່ patches ແຫຼ່ງແລະ script (ສອງສາມສິບ KB).
+- ແບບຈໍາລອງແລະການປະຕິບັດບໍ່ໄດ້ຢູ່ໃນ repo ນີ້ - ພຽງແຕ່ແຫຼ່ງ patches ແລະ scripts (ສອງສາມສິບ KB).
 - ການປັບປຸງຂັ້ນເທິງຈະຂຽນໃສ່ການປ່ຽນແປງ overlay ແລະ ຈໍາ ເປັນຕ້ອງມີການສ້ອມແປງຄືນ ໃຫມ່; Ctrl + Space ແມ່ນຖືກສະຫງວນໄວ້, ປ່ຽນແຜນທີ່ມັນໃນທາງຫຍໍ້ `config_client.py` (ເຊັ່ນ: F9, Alt + Q).
 
 ## ໃບອະນຸຍາດ & ກູ້ຢືມ
 
-Upstream HaujetZhao/CapsWriter-Offline ແມ່ນ MIT; patches ແລະ scripts ຢູ່ທີ່ນີ້ຍັງແມ່ນ MIT ⁇ ເບິ່ງ README.md.
+Upstream NqeetZhao/CapsWriter-Offline ແມ່ນ MIT; patches ແລະ scripts ຢູ່ທີ່ນີ້ແມ່ນ MIT - ເບິ່ງ README.md.
 
 ---
 

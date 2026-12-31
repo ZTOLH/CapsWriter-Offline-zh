@@ -25,12 +25,12 @@ Windows kalayan v2.6 resmi klien / server ditambah modél SenseVoice-Small-ONNX 
 
 ## Catetan
 
-- Modél jeung executables teu di repo ieu ⁇ ngan patches sumber na Aksara (sababaraha belasan KB).
+- Model sareng executable henteu aya dina repo ieu - ngan ukur sumber patch sareng skrip (sababaraha belasan KB).
 - Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Lisénsi & Kredit
 
-Upstream HaujetZhao/CapsWriter-Offline nyaéta MIT; patch jeung skrip di dieu ogé MIT ⁇ tingali README.md.
+Hulu HaujetZhao / CapsWriter-Offline nyaéta MIT; patch sareng skrip di dieu ogé MIT - tingali README.md.
 
 ---
 

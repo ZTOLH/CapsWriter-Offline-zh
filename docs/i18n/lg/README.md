@@ -25,12 +25,12 @@ Windows ne v2.6 eya official client/server plus SenseVoice-Small-ONNX model (~41
 
 ## Ebimu ku byo
 
-- Models and executables are not in this repo ⁇ only source patches and scripts (a few dozen KB). ⁇ ⁇ ♀️ ⁇ ♂️ ⁇ ♀︎
+- Models ne executables teziri mu repo eno — source patches ne scripts zokka (a few dozen KB).
 - Okuddaabiriza okw'oku ntikko kuwandiika enkyukakyuka z'okussaako era kwetaagisa okuzza obuggya; Ctrl+Space kibeera kyekusifu, kiddemu mu ngeri ya `config_client.py` (ng'ekyokulabirako F9, Alt+Q).
 
 ## License & Credits
 
-Upstream HaujetZhao/CapsWriter-Offline ye MIT; patches ne ssennyiga wano nazo za MIT ⁇ laba README.md.
+Upstream HaugetZhao/CapsWriter-Offline ye MIT; patches ne scripts wano nazo MIT — laba README.md.
 
 ---
 

@@ -25,12 +25,12 @@ Windows oficial v2.6 cliente/servidor ukjamaraki SenseVoice-Small-ONNX modelo (~
 
 ## Nota
 
-- Aka wakichäwinx janiw modelo ukatx ejecutable ukanakanikiti ⁇ chiqpach askichawinaka ukatx scripts (kamas pä tunka KB) ukakiw utji.
+- Modelos ukat executables janiwa utjiti uka repo-n — fuente patch'anakwa, script'ak (naka docenas KB).
 - Upstream (qhipar sariri) askichawinakax overlay (sobrepuesto) mayjt'awinakaruw apkatani, ukatx mayamp askichayañawa wakisi; Ctrl+Space ukax reservadowa, `config_client.py` jisk'a thakhi taypinw wasitat uñstayaña (F9, Alt+Q).
 
 ## Licencia & Créditos
 
-Upstream HaujetZhao/CapsWriter-Offline ukax MIT; patches ukat scripts ukanakax MIT ukjamarakikiwa ⁇ README.md uñxatt'ama.
+Uñt'äwix HaujetZhao/CapsWriter-Offline ukax MIT; parches ukat scripts ukanakaw ukhamawa — qhana README.md.
 
 ---
 

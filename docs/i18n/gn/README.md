@@ -25,12 +25,12 @@ Windows ndive cliente/servidor v2.6 oficial ha SenseVoice-Small-ONNX modelo (~41
 
 ## Ñemohenda:
 
-- Modelo ha ejecutable-kuéra noĩri ko repo-pe ⁇ fuente añónte umi parche ha script (heta kB).
+- Modelo ha ejecutable noĩri ko repo-pe — parche ha script fuente rehegua añoite (mbovymi docena KB).
 - Umi mejora yvate gotyo omohendáva ohasapáma umi cambio de superposición ha oikotevẽ ojejokojey; Ctrl+Espacio oñemoĩ reserva, oñemohenda jey `config_client.py`-pe (techapyrã F9, Alt+Q).
 
 ## Licencia & Créditos rehegua
 
-Upstream HaujetZhao/CapsWriter-Offline ha'e MIT; umi ñembopyahu ha jehaipy ko'ápe avei MIT ⁇ ehecha README.md.
+Yvate gotyo HaugetZhao/CapsWriter-Offline ha'e MIT; umi parche ha script ko’ápe ha’e avei MIT — ehecha README.md.
 
 ---
 

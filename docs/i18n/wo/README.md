@@ -16,8 +16,8 @@ Jëfandikukat bu xët wi di ab soppi ak ay bindukaay yuy toppatoo/tàmbali Windo
 
 Jëfandikoo: dajale[mbind mu mat ak modil, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), génne ko ci biti drive bi te tàmbalee `启动语音输入.bat`.
 Tànnal **Ctrl+Space** ci benn àll bu ñuy dugal ngir tàmbalee bind, ba noppi tegwaat ko ngir dugal téere bi.
-Jëfandikukat: jële client.zip / server.zip ak SenseVoice, def `git apply patch.diff` ci root (walla coppite `overlay/`), ba noppi coppite ZPT2Z ci install root.
-Jëfandikukat:
+Patch biñ defaree loxo: genneel v2.6 client.zip / serwër.zip ak xeetu SenseVoice, nga def `git apply patch.diff` ci root bi (wala nga kopie `overlay/`), ba noppi nga kopie `scripts/` ci root bi ngay samp.
+Wàllub yoon: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Yëfandikukat yi
 
@@ -25,12 +25,12 @@ Windows ak v2.6 client/server plus SenseVoice-Small-ONNX model (~414 MB, ñu ko 
 
 ## Xët yi ci wàll gi
 
-- Modil yi ak jëfekaay yi nekkul ci repo bii ⁇ ay coppite yu am solo la (ñenn fukki KB).
+- Modèle yi ak executable yi nekkul ci repo bii - ay patch ak script yu am solo (fukki-fukki KB yu néew).
 - Jëfandikoo yi ñu gën a màgg di ko soppi ci ay soppi yuy topp te soxlaat re-patching; Ctrl+Space dañu koy tëral, jubal ko ci ab coppite `config_client.py` (ni mel ni F9, Alt+Q).
 
 ## Lisans ak cox-cox
 
-HaujetZhao/CapsWriter-Offline ci kaw mooy MIT; ay coppite ak ay bind yu nekk fii itam ñooy MIT ⁇ xool README.md.
+HaujetZhao/CapsWriter-Offline mooy MIT; patch yi ak skript yi fi nekk itam MIT lañu - xoolal README.md.
 
 ---
 

@@ -25,12 +25,12 @@ Windows oo leh rasmi v2.6 macmiil / server oo lagu daray SenseVoice-Small-ONNX m
 
 ## Xogta
 
-- Moodooyinka iyo waxyaabaha la fulin karo kuma jiraan keydkan ⁇ kaliya ilaha isha iyo qoraallada (toban daraasiin KB).
+- Qaababka iyo kuwa la fulin karo kuma jiraan kaydkan - kaliya isha balastar iyo qoraal (dhowr darsin KB).
 - Cusbooneysiinta kor ku xusan waxay beddeleysaa isbeddelada dulsaarka waxayna u baahan tahay dib-u-habeyn; Ctrl + Space waa la hayaa, dib ugu hagaaji gaagaaban `config_client.py` (tusaale ahaan F9, Alt + Q).
 
 ## Liisanka & Lacagta
 
-Upstream HaujetZhao/CapsWriter-Offline waa MIT; balastarrada iyo qoraallada halkan sidoo kale waa MIT ⁇ fiiri README.md.
+Upstream HaujetZhao/CapsWriter-offline waa MIT; dhejisyada iyo qoraallada halkan sidoo kale waa MIT - eeg README.md.
 
 ---
 

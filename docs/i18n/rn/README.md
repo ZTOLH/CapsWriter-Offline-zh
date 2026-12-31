@@ -25,12 +25,12 @@ Windows n'ivyavugiwe na v2.6 client/server plus SenseVoice-Small-ONNX model (~41
 
 ## Amanota
 
-- Imigwi n'ibikoresho bitunganijwe ntibiri muri iyi repo ⁇ gusa impapuro z'inyanduruko n'ivyandikano (ibice bikeyi vy'amagarama).
+- Ivyitegererezo n’ibikorwa ntibiri muri iyi repo — ni ibice vy’inkomoko n’inyandiko gusa (ama KB makeyi).
 - Ibikorwa vyo kwongereza ubuhinga bwo kurengera birasubiramwo impinduka z'inyongera kandi bisaba gusubiriza; Ctrl+Space irabitswe, ihindure mu nzira ngufi `config_client.py` (nk'akarorero F9, Alt+Q).
 
 ## Urutonde rw'ibitabu vy'umutsindo
 
-HaujetZhao/CapsWriter-Offline ni MIT; impapuro n'inyandiko ngaha na zo nyene ni MIT ⁇ raba README.md.
+Imbere y’uruzi HaujetZhao/Umwanditsi-Itari ku murongo ni MIT; ibipande n’inyandiko hano navyo ni MIT — raba README.md.
 
 ---
 

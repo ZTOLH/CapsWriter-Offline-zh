@@ -25,12 +25,12 @@ Windows nisqawan oficial v2.6 client/server plus SenseVoice-Small-ONNX modelo (~
 
 ## Qelqasqa
 
-- Modelo, ejecutable nisqa imaqa mana kay repo nisqapichu kachkan ⁇ chanin patchkuna, scriptkunallataq (aswan chunka kilobytes).
+- Modelo, ejecutable nisqa imaqa mana kay repo nisqapichu kachkan chanin patchkuna, scriptkunallataq (aswan chunka kilobytes).
 - Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Licenciakuna & Creditos
 
-Upstream HaujetZhao/CapsWriter-Offline nisqaqa MIT nisqam; kaypi kaq patchkuna, scriptkunapas MIT nisqam ⁇ qhaway README.md.
+Upstream HaujetZhao/CapsWriter-Offline nisqaqa MIT; kay patches-kunapas, script-kunapas MIT-kunan. README.md qhaway.
 
 ---
 

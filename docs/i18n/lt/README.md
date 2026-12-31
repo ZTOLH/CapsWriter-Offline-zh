@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# CapsWriter-Offline kinų išplėstinis leidimas (Ctrl+Space perjungimas)
+# „CapsWriter-Offline“ kinų patobulintas leidimas (Ctrl + tarpo perjungimas)
 
-Kliento šaltinio pataisa ir "Windows" priežiūros/autostart skriptų HaujetZhao/CapsWriter-Offline v2.6. pakeičia hold-CapsLock-to-talk su Ctrl+Space jungikliu, ir ištaisys pakartotinio paleidimo gedimus, konsolės langus, trūkstamas užuominas ir neatkurtus procesus.
+Kliento šaltinio pataisa ir Windows prižiūrėtojo / automatinio paleidimo scenarijai, skirti HaujetZhao / CapsWriter-Offline v2.6. Pakeičia „Hold-CapsLock“, kad kalbėtų, jungikliu „Ctrl“ + tarpo klavišas ir ištaisomos iš naujo paleidimo gedimai, konsolės langai, trūkstami ženklai ir neatkurti procesai.
 
 ## Įvairūs požymiai
 
-- Ctrl+Space paspaudimas perjungti su tikru modifikatorių+rakto suderinimu; rakto laikymas neatšaukiamas, o paprastas Space neturi įtakos
-- Sintetiškai sugeneruoti garso signalai, skirti pradėti arba sustabdyti darbą (neprivaloma naudoti jokių elementų); įtraukta tik interpunkcijos tyla
-- Nustatytas variklis pakeistas į "SenseVoice" (greitesnis ir tikslesnis CPU, įmontuota interpunkcija); modeliai ir protokolas nepaliesti
-- Priežiūrėtojas tikrina kas 4 s: proceso medžio būklę, BrokenPipe, 6016 prievadą, ryšio būseną ir iš naujo paleisti pažeistą dalį
-- Vaikai paleisti su CREATE_NO_WINDOW (be juodų konsolės langų); paslėptas VBS paleidimas ir neprivalomas automatinis paleidimo paleidimas
+- Ctrl + tarpo paspaudimas ir perjungimas su tikrojo modifikatoriaus + klavišo atitikimu; Laikant klavišą neatšaukiama, o paprastas tarpas neturi įtakos
+- Kode sugeneruoti sintezuoti pradžios/sustabdymo garso signalai (nereikia jokių išteklių); tik skyrybos ženklų tyla neįterpiama
+- Numatytasis variklis perjungtas į „SenseVoice“ (greitesnis ir tikslesnis CPU, įtaisyta skyryba); modeliai ir protokolas nepaliesti
+- Prižiūrėtojas tikrina kas 4 s: proceso medžio būklę, BrokenPipe, 6016 prievadą, ryšio būseną ir iš naujo paleidžia nepavykusią dalį
+- Vaikai paleisti su CREATE_NO_WINDOW (nėra juodų konsolės langų); paslėptas VBS paleidimas ir pasirenkamas įkrovos automatinis paleidimas
 
 ## Greitas pradžia
 
-Rekomenduojama: atsisiųsti [pilną rinkinį su modeliu, 553 MB] https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip, ištrinti iš sistemos disko ir paleisti `启动语音输入.bat`.
-Spauskite **Ctrl+Space** bet kuriame įvesties lauke, kad pradėtumėte įrašyti, tada dar kartą paspauskite, kad įterptumėte tekstą.
-Rankinis pataisas: ištraukite oficialią v2.6 client.zip / server.zip ir SenseVoice modelį, paleiskite `git apply patch.diff` į šaknį (arba nukopijuokite `overlay/`), tada nukopijuoti `scripts/` į įdiegimo šaknį.
+Rekomenduojama: atsisiųskite [visą paketą su modeliu, 553 MB] (https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), ištraukite iš sistemos disko ir paleiskite `启动语音输入.bat`.
+Paspauskite **Ctrl + Space** bet kuriame įvesties lauke, kad pradėtumėte įrašymą, tada paspauskite dar kartą, kad įterptumėte tekstą.
+Rankinis pataisas: ištraukite oficialų v2.6 client.zip / server.zip ir SenseVoice modelį, paleiskite `git apply patch.diff` šaknyje (arba nukopijuokite `overlay/`), tada nukopijuokite `scripts/` į diegimo šaknį.
 Modelio kelias: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Reikalavimas
 
-Windows su oficialios v2.6 kliento/serverio ir SenseVoice-Small-ONNX modelio versija (~414 MB, atsisiųsta iš pirminių leidimų, čia neįtraukta).
+„Windows“ su oficialiu v2.6 klientu / serveriu ir „SenseVoice-Small-ONNX“ modeliu (~414 MB, atsisiųsta iš ankstesnių leidimų, čia neįtraukta).
 
 ## Pastabos
 
-- Modeliai ir vykdytini dokumentai nėra šiame repo ⁇ tik šaltinių pataisos ir skriptų (kelių dešimčių KB).
-- Upstream atnaujinimai perrašo apkrovos pakeitimus ir reikalauja pakartotinio pataisymo; Ctrl+Space yra rezervuota, perrašykite ją `config_client.py` trumposiuose keliuose (pvz., F9, Alt+Q).
+- Modelių ir vykdomųjų failų šiame atpirkime nėra – tik šaltinio pataisos ir scenarijai (kelios dešimtys KB).
+- Atnaujinimai prieš srovę perrašo perdangos pakeitimus ir reikalauja iš naujo pataisyti; Ctrl + tarpas yra rezervuotas, perjunkite jį `config_client.py` sparčiaisiais klavišais (pvz., F9, Alt + Q).
 
 ## Licencijos ir kreditai
 
-Upstream HaujetZhao/CapsWriter-Offline yra MIT; pataisos ir skriptų čia taip pat yra MIT ⁇ žr. README.md.
+Prieš srovę HaujetZhao/CapsWriter-Offline yra MIT; pataisos ir scenarijai čia taip pat yra MIT – žr. README.md.
 
 ---
 

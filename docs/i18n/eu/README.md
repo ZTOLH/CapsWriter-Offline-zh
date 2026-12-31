@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# CapsWriter-Offline txinerazko edizio hobetua (Ctrl+Espazioaren aldaketa)
+# CapsWriter-Lineaz kanpoko txinatar edizio hobetua (Ktrl+Zunea txandakatu)
 
-HaujetZhao/CapsWriter-Offline v2.6-rentzako Windows Supervisor / Autostart gidoia gehi bezeroaren iturburuaren patxa. Ctrl + Space etengailu batekin hold-CapsLock-to-talk ordezkatzen du, eta berriro martxan jartzeko akatsak, kontsolaren leihoak, falta diren pistak eta berreskuratu gabeko prozesuak konpontzen ditu.
+Bezeroaren iturburuko adabakia eta Windows gainbegiratzailea/autostart scriptak HaujetZhao/CapsWriter-Offline v2.6. Eutsi-CapsLock-to-talk Ktrl+Space etengailuarekin ordezkatzen du, eta berrabiarazi akatsak, kontsolaren leihoak, falta diren seinaleak eta berreskuratu gabeko prozesuak konpontzen ditu.
 
 ## Berezitasunak
 
-- Ctrl+Espazio sakatu, benetako modifikatzailea+teklatuaren parekidetasunarekin aldatzeko; tekla mantenduz ez da ezeztatzen, eta espazio arrunta ez da eragiten
-- Hasiera / gelditzeko audio-seinale sintetizatuak kodean sortutakoak (ez da beharrezkoa baliabiderik); puntuazio-soilik isiltasuna ez da txertatzen
-- Ahalmen gabeko motorra SenseVoice-ra pasatu da (azkarragoa eta zehatzagoa CPUan, puntuazioa barne); ereduak eta protokoloa ukitu gabe
-- Supervisor 4 s behin egiaztatzen du: prozesua zuhaitza osasuna, BrokenPipe, 6016 portu, konexio egoera, eta huts egin zati berrabiarazi
-- Haurrak CREATE_NO_WINDOW-rekin abiarazten dira (kontsolaren leiho beltzik ez); VBS hasiera ezkutatua eta aukerako martxan jartze automatikoa
+- Ktrl+Space sakatu to/toggle benetako modifikatzaile+tekla bat etortzearekin; tekla mantenduz ez da bertan behera uzten, eta zuriune arruntak ez du eragiten
+- Kodean sortutako audio-seinaleak abiarazteko/gelditzeko sintetizatuak (ez dago aktiborik behar); puntuazio-silunea soilik ez da txertatzen
+- Motor lehenetsia SenseVoice-ra aldatu da (azkarragoa eta zehatzagoa CPUan, puntuazio integratua); ereduak eta protokoloak ukitu gabe
+- Begiraleak 4 s behin egiaztatzen du: prozesuaren zuhaitzaren osasuna, BrokenPipe, 6016 ataka, konexioaren egoera eta huts egin duen zatia berrabiarazten du.
+- CREATE_NO_WINDOW-rekin abiarazitako haurrak (ez dago kontsolaren leiho beltzetan); ezkutuko VBS abiarazte eta aukerako abiarazte automatikoa
 
 ## Azkar hasi
 
-Gomendatzen da: deskargatu [pakete osoa ereduarekin, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), atera sistemako diskotik eta exekutatu `启动语音输入.bat`.
-Sakatu **Ctrl+Space** edozein sarrera eremutan grabatzen hasteko, eta gero sakatu berriro testua txertatzeko.
-Eskuz egindako patch-a: extract official v2.6 client.zip / server.zip eta SenseVoice eredua, `git apply patch.diff` martxan jarri erroan (edo kopiatu `overlay/`), eta ondoren kopiatu ZPT2Z instalazio erroan.
-Modeloaren ibilbidea: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+Gomendatua: deskargatu [sorta osoa modeloarekin, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), atera sistemako unitatetik kanpo eta exekutatu `启动语音输入.bat`.
+Sakatu **Ctrl+Space** edozein sarrera-eremutan grabatzen hasteko, eta sakatu berriro testua txertatzeko.
+Eskuzko adabakia: atera v2.6 client.zip / server.zip ofiziala eta SenseVoice eredua, exekutatu `git apply patch.diff` erroan (edo kopiatu `overlay/`), eta ondoren kopiatu `scripts/` instalazio erroan.
+Ereduaren bidea: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Beharrezkoak
 
-Windows v2.6 bezero/zerbitzari ofizialarekin eta SenseVoice-Small-ONNX ereduarekin (~414 MB, aurreko argitalpenetatik deskargatua, hemen ez dago barne).
+Windows v2.6 bezero/zerbitzari ofiziala eta SenseVoice-Small-ONNX ereduarekin (~ 414 MB, upstream bertsioetatik deskargatuta, hemen ez dago sartuta).
 
 ## Oharrak
 
-- Modeloak eta exekutagarriak ez daude errepertorio honetan ⁇ soilik sorburu patch-ak eta gidoia (dozena batzuk KB).
-- Aurrerako eguneratzeek gainjartze aldaketak gainidazten dituzte eta berriro konpondu behar dira; Ctrl+Espazioa erreserbatuta dago, `config_client.py` lasterbideetan birmapa ezazu (adibidez F9, Alt+Q).
+- Ereduak eta exekutagarriak ez daude reposi honetan: iturburu-adabakiak eta script-ak soilik (dozena bat KB).
+- Upstream berritzeek gainidazten dituzte gainjarri aldaketak eta berriro adabakia eskatzen dute; Ktrl+Space erreserbatuta dago, birmapa ezazu `config_client.py` lasterbideetan (adibidez, F9, Alt+Q).
 
 ## Lizentzia eta kredituak
 
-Upstream HaujetZhao/CapsWriter-Offline MIT da; patch eta gidoiak ere MIT dira ⁇ ikusi README.md.
+Upstream HaujetZhao/CapsWriter-Offline MIT da; adabakiak eta script-ak hemen ere MIT dira - ikus IRAKURRI.md.
 
 ---
 

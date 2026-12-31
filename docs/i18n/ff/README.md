@@ -25,12 +25,12 @@ Windows be v2.6 official client/server plus SenseVoice-Small-ONNX model (~414 MB
 
 ## Nootaaji
 
-- Modelji be executable'en wala nder ɗo repo ⁇ patches e scriptji source tan (dozenji seɗɗa KB).
+- Modeluuji e kuutorɗe ngonaa e ndee repo — ko patchuuji e binndanɗe iwdi tan (KB seeɗa).
 - Fartolji je ɗon ɓesda ɗon jaɓɓa boɗɗum be waylitolji e yiɗi ɓe ɗo waɗa habaru; Ctrl+Space ɗon mari, ɓe ɗo waɗana ɗum nder dabareeji laɓɓinol `config_client.py` (bana F9, Alt+Q).
 
 ## License & Credits
 
-Upstream HaujetZhao/CapsWriter-Offline woni MIT; patches be scriptji ɗo'o bo'o ɗon nder MIT ⁇ laara README.md.
+Dow HaujetZhao/CapsWriter-Offline ko MIT; paɗe e binndanɗe ɗoo kadi ko MIT — ƴeew README.md.
 
 ---
 

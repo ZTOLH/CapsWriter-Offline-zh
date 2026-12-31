@@ -25,12 +25,12 @@ Matapihi me te kaihoko / kaituku v2.6 mana me te tauira SenseVoice-Small-ONNX (~
 
 ## Ngā mōhiohio
 
-- Kāore ngā tauira me ngā kōnae whakahaere i roto i tēnei repo ⁇ anake nga patches pūtake me ngā tuhinga (he torutoru tekau KB).
+- Kāore ngā tauira me ngā kōnae whakahaere i roto i tēnei repo anake nga patches pūtake me ngā tuhinga (he torutoru tekau KB).
 - Upstream upgrades overwrite overlay changes and require re-patching; Kei te rāhui Ctrl+Space, remap it in `config_client.py` shortcuts (eg F9, Alt+Q).
 
 ## Raihana & Ngā Kaupapa
 
-Upstream HaujetZhao/CapsWriter-Offline ko MIT; he MIT ano nga papa me nga tuhinga i konei ⁇ tirohia README.md.
+Upstream HaujetZhao/CapsWriter-Offline ko MIT; he MIT ano nga papa me nga tuhinga i konei tirohia README.md.
 
 ---
 

@@ -25,12 +25,12 @@ Windows ka semmuso v2.6 client/server le SenseVoice-Small-ONNX model (~414 MB, e
 
 ## Dintlha
 
-- Dimojule le di-executable ga di mo polokelong eno ⁇ ke fela dikhopi tsa motheo le dikwalo (diketekete tsa dikilobate).
+- Dikai le executables ha di ka repo ena - feela mohlodi dipetšhe le dingolwa (tse seng kae dozen KB).
 - Go tokafatsa go kwa godimo go tla kwala mo godimo ga diphetogo tsa overlay mme go tlhoka gore o di tsenye gape; Ctrl+Space e boloketswe, e dire gape ka ditsela tse dikhutshwane tsa `config_client.py` (sekao F9, Alt+Q).
 
 ## Laesense & Dikadimo
 
-Upstream HaujetZhao/CapsWriter-Offline ke MIT; di patch le dikwalo tse di fa le tsona ke tsa MIT ⁇ bona README.md.
+HaujetZhao / CapsMokwadi-Offline ke MIT; dipetšhe le dikwalwa fano le tsone ke tsa MIT — bona README.md.
 
 ---
 

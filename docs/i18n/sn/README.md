@@ -25,12 +25,12 @@ Windows ne official v2.6 client/server plus SenseVoice-Small-ONNX model (~414 MB
 
 ## Mashoko
 
-- Models uye executables havasi repo ichi ⁇ chete mabviro patches uye manyorero (mazana mashoma KB).
+- Mamodheru uye zvinotemerwa hazvisi mune ino repo - chete sosi zvigamba uye zvinyorwa (makumi gumi nemaviri KB).
 - Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Zviremera & Credits
 
-Upstream HaujetZhao/CapsWriter-Offline ndeye MIT; zvigadziriso uye zvinyorwa pano zvakare zviri MIT ⁇ ona README.md.
+Kumusoro HaujetZhao/CapsWriter-Offline is MIT; zvigamba uye zvinyorwa pano zvakare MIT - ona README.md.
 
 ---
 

@@ -25,12 +25,12 @@ Windows karo resmi v2.6 klien / server plus model SenseVoice-Small-ONNX (~ 414 M
 
 ## Cathetan
 
-- Model lan executable ora ana ing repo iki ⁇ mung patch sumber lan skrip (sawetara rolas KB).
+- Model lan executable ora ana ing repo iki mung patch sumber lan skrip (sawetara rolas KB).
 - Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Lisensi & Kredit
 
-Upstream HaujetZhao / CapsWriter-Offline yaiku MIT; patch lan skrip ing kene uga MIT ⁇ waca README.md.
+Hulu HaujetZhao / CapsWriter-Offline yaiku MIT; patch lan skrip ing kene uga MIT - deleng README.md.
 
 ---
 
