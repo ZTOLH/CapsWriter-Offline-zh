@@ -2,35 +2,35 @@
 
 # CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle)
 
-Client Source Patch plus Windows supervisor/autostart scripts for HaujetZhao/CapsWriter-Offline v2.6. Inotsiva hold-CapsLock-to-talk neCtrl+Space toggle, uye inogadzirisa kutadza kutangazve, mahwindo emagetsi, zviratidzo zvisiripo uye maitiro asina kudzorerwa.
+Client source patch plus Windows supervisor/autostart scripts for HaujetZhao/CapsWriter-Offline v2.6. Inotsiva hold-CapsLock-to-talk neCtrl+Space toggle, uye inogadzirisa kutadza kutangazve, mahwindo ekunyaradza, zviratidzo zvisipo uye maitiro asina kudzorerwa.
 
 ## Zvinhu
 
-- Ctrl+Space Press-to-toggle nechinhu chaicho chinoshandura + kiyi inoenderana; kuchengeta kiyi hakubvisi, uye nzvimbo yakajeka haina kukanganiswa
-- Synthesized kutanga / kumisa ruzha zviratidzo akagadzirwa mumanyorerwo (hapana zvinhu zvinodiwa); chete punctuation-kunyaradza hakusi kuiswa
-- Injini yekusaita yakashandurwa kuita SenseVoice (yakakurumidza uye yakarurama pane CPU, yakavakirwa-mukati punctuation); mamodheru uye protocol isina kukanganiswa
-- Supervisor anoongorora ose 4 s: muitiro muti utano, BrokenPipe, chiteshi 6016, kubatana mamiriro, uye restarts zvikanganiso chikamu
-- Vana vanotanga neCREATE_NO_WINDOW (hapana mahwindo ematema emakonzo); VBS startup yakavanzika uye sarudzo yekutanga otomatiki
+- Ctrl+Space press-to-toggle with real modifier+key matching; holding the key does not cancel, uye plain Space haina kukanganiswa
+- Synthesized kutanga / kumisa Audio zviratidzo kunotangira muna bumbiro (hapana zvinhu zvinodiwa); punctuation chete runyararo haina akaisa
+- Default injini akachinjira kuna SenseVoice (nokukurumidza uye yakarurama pane CPU, pakuvara punctuation); mienzaniso uye dzakati untouched
+- Supervisor anoongorora ose 4 s: muitiro muti utano, BrokenPipe, chengarava 6016, kubatana mamiriro, uye restarts vakakundikana chikamu
+- Vana vakatanga neCREATE_NO_WINDOW (hapana mahwindo erima console); yakavanzwa VBS kutanga uye sarudzo yekutanga auto
 
 ## Kutanga Nokukurumidza
 
-Zano: kudhawunirodha [zvakazara bhokisi nemhando, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), tora kunze kwechikwata chehurongwa uye kumhanya `启动语音输入.bat`.
-Dzvanya **Ctrl+Space** mune chero munda wekupinda kuti utange kunyora, wobva wadzvanyazve kuisa rugwaro.
-Manual patch: tora v2.6 yepamutemo client.zip / server.zip uye iyo SenseVoice modhi, kumhanya `git apply patch.diff` mudzi (kana kuteedzera `overlay/`), wobva watora `scripts/` kune yekuisa midzi.
-Muenzaniso nzira: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+Yakakurudzirwa: download the [full bundle with model, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), extract kunze kwesystem drive uye runza `启动语音输入.bat`.
+Dzvanya **Ctrl+Space** mune chero munda wekupinda kuti utange kurekodha, wobva wadzvanya zvakare kuti uise zvinyorwa.
+Manual patch: bvisa v2.6 yepamutemo client.zip / server.zip uye SenseVoice modhi, mhanya `git apply patch.diff` mumudzi (kana kuteedzera `overlay/`), wobva wateedzera `scripts/` kumudzi wekuisa.
+Nzira yemuenzaniso: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Zvinodikanwa
 
-Windows ine yepamutemo v2.6 mutengi / server pamwe SenseVoice-Small-ONNX modhi (~ 414 MB, yakadhindwa kubva kumusoro kwekuburitswa, haina kuverengerwa pano).
+Windows ne official v2.6 client/server plus SenseVoice-Small-ONNX model (~414 MB, downloaded from upstream releases, not included here).
 
 ## Mashoko
 
-- Models uye executables havasi mu repo ⁇ chete manyuko patches uye magwaro (zvikamu zviduku KB).
-- Upstream upgrades overwrite overlay kuchinja uye zvinoda patching zvakare; Ctrl+Space yakachengetwa, remap nayo `config_client.py` shortcuts (semuenzaniso F9, Alt+Q).
+- Models uye executables havasi repo ichi ⁇ chete mabviro patches uye manyorero (mazana mashoma KB).
+- Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Zviremera & Credits
 
-Upstream HaujetZhao/CapsWriter-Offline iri MIT; patches uye manyorerwo pano variwo MIT ⁇ ona README.md.
+Upstream HaujetZhao/CapsWriter-Offline ndeye MIT; zvigadziriso uye zvinyorwa pano zvakare zviri MIT ⁇ ona README.md.
 
 ---
 

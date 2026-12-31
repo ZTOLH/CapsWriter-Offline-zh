@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# CapsWriter-Offline chinesesch Verstäerkung (Ctrl+Space Towgle)
+# CapsWriter-Offline Chinesesch Enhanced Edition (Ctrl+Space Schalter)
 
-Client Quellpatch plus Windows Supervisor/Auto Start Skript fir HaujetZhao/CapsWriter-Offline v2.6. Ersetzt hold-CapsLock-to-talk mat engem Ctrl+Space Touggle, a fixéiert Neustartfehler, Konsolfenster, verluer Signaler an net erholt Prozesser.
+Client Source Patch plus Windows Supervisor/Autostart Scripts fir HaujetZhao/CapsWriter-Offline v2.6. Ersetzt Hold-CapsLock-to-talk mat engem Ctrl+Space Schalter, a fixéiert nei Startfehler, Konsolfenster, fehlend Tipps an net erholte Prozesser.
 
 ## Features
 
-- Ctrl+Space Press-to-Toggle mat realen Modifier+Schlüssel Match; Halt de Schëlder net annuléiert, an einfach Plaz ass net beaflosst
-- Synthetesch Start/Stop Audio Signaler generéiert an Code (nicht Assets gebraucht); nëmmen d'Punktuéierung-Still ass net uginn
-- Standardmotor op SenseVoice gestuerwen (schneller a méi präzis op der CPU, e gebaut Punktur); Modeller an Protokoll net beréiert
-- Den Supervisor kontrolléiert all 4 S: Prozessbaumgesundheet, BrokenPipe, Port 6016, Verbindungszäit, an de gescheitene Deel erëmstart
-- Kanner mat CREATE_NO_WINDOW gestart (keen schwaarzen Konsolfenster); verstoppt VBS Start an optionell Autostart Boot
+- Ctrl+Space-Press-to-toggle mat realer Modifier+Key Matching; den Schlëssel hält net annuléiert, an einfach Space ass onberéiert
+- Synthetiséiert Start-/Stop-Audiosignaler, déi am Code generéiert ginn (keng Assets néideg); nëmmen d'Punktuatiounsstëmmung gëtt net agefouert
+- De Standardmotor ass op SenseVoice gewiesselt (séier a méi präzis op der CPU, agebaute Punktuatioun); Modeller a Protokoll net beréiert
+- Supervisor iwwerpréift all 4 s: Prozess Bam Gesondheet, BrokenPipe, port 6016, Verbindung Staat, an ufänkt de gescheitert Deel
+- Kanner gestart mat CREATE_NO_WINDOW (no schwaarz Konsolfensteren); verstoppt VBS Start an optional Boot Autostart
 
 ## Schnell Start
 
-Recommandéiert: Download de [Full Bundle mat Modell, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), extrahéieren ausserhalb vum System Drive an lafen `启动语音输入.bat`.
-Dréckt **Ctrl+Space** an all Inputfeld fir d'Aufnahme ze starten, dann dréit nach eng Kéier fir den Text opzehuelen.
-Manuell Patch: extrahéiert offiziell v2.6 client.zip / server.zip an de SenseVoice Modell, lafen `git apply patch.diff` an der Wuerzel (oder kopéieren `overlay/`), dann kopéieren ZTF2Z op d'Installatioun Wuerzel.
+Recommandéiert: download [full bundle with model, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), extrahéieren ausserhalb vum System Drive a lafen `启动语音输入.bat`.
+Dréckt **Ctrl+Space** an engem Inputfeld fir d'Opnam ze starten, da dréckt nach eng Kéier fir den Text anzesetzen.
+Manuell Patch: extrahéiert offiziell v2.6 client.zip / server.zip an de SenseVoice Modell, leeft `git apply patch.diff` am Root (oder kopéiert `overlay/`), kopéiert dann `scripts/` op d'Installatioun Root.
 Modellwee: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## D'Erfuerderunge
 
-Windows mat offizieller Client/Server v2.6 plus SenseVoice-Small-ONNX Modell (~414 MB, aus Upstream Verëffentlechungen erofgelueden, net hei abegraff).
+Windows mat offiziellen v2.6 Client/Server plus SenseVoice-Small-ONNX Modell (~414 MB, erofgeluede vu Upstream Releases, net hei abegraff).
 
 ## Notzen
 
-- Modeller an Exekutabel sinn net an dësem repo ⁇ nëmmen Quellpatches a Skript (e puer Dutzend KB).
-- Upstream Upgrades iwwerschreiwen d'Verännerungen vun der Iwwerlagerung an erfuerderen nei Patch; Ctrl+Space ass reservéiert, remap et an `config_client.py` Schnëttwierker (zB F9, Alt+Q).
+- Modeller an ausféierbar Dateien sinn net an dësem Repo ⁇ nëmmen Quell Patches a Skripte (e puer Dosende KB).
+- Upstream Upgrades iwwerschreiwen d'Overlay Ännerungen an erfuerderen nei Patching; Ctrl+Space ass reservéiert, remapt et an `config_client.py` Shortcuts (zB F9, Alt+Q).
 
 ## Lizenz & Kreditt
 
-Upstream HaujetZhao/CapsWriter-Offline ass MIT; Patches an Skript hei sinn och MIT ⁇ kuckt README.md.
+Upstream HaujetZhao/CapsWriter-Offline ass MIT; Patches a Skripte hei sinn och MIT ⁇ kuckt README.md.
 
 ---
 

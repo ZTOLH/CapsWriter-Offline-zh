@@ -2,35 +2,35 @@
 
 # CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle)
 
-Client source patch plus Windows supervisor/autostart scripts for HaujetZhao/CapsWriter-Offline v2.6. E nka sebaka sa hold-CapsLock-to-talk ka Ctrl+Space toggle, 'me e lokisa ho hloleha ha ho qala bocha, lifensetere tsa console, matšoao a sieo le lits'ebetso tse sa fumanoeng.
+Client mohloding patch mmoho le Windows mookameli / autostart mengolo bakeng sa HaujetZhao / CapsWriter-Offline v2.6. nka sebaka sa tšoara-CapsLock-to-puo ka Ctrl + Space toggle, 'me e lokisa qala botjha ho hloleha, console lifensetere, sieo cues le unrecovered dithulaganyo.
 
 ## Likarolo
 
-- Ctrl+Space press-to-toggle le modifier ea sebele+key matching; ho tšoara senotlolo ha ho hlakole, 'me sebaka se tloaelehileng ha se amehe
-- Lits'oants'o tse hlahisoang ka khoutu tsa ho qala le ho emisa (ha ho na lisebelisoa tse hlokahalang); ha ho kenngoe lentsoe la khutso feela
-- Enjene e sa feleng e fetohetse ho SenseVoice (e potlakileng le e nepahetseng ka CPU, e nang le li-punctuation); mefuta le protocol ha li na tšusumetso
-- Tlhokomelo e hlahloba ka mor'a metsotsoana e meng le e meng e mene: boemo ba sefate sa ts'ebetso, BrokenPipe, boema-kepe 6016, boemo ba khokahano, 'me e qala karolo e hlolehang bocha
-- Bana ba qalile ka CREATE_NO_WINDOW (ha ho na lifensetere tse ntšo tsa console); VBS e patiloeng ea ho qala le boot e sa lefelloeng ea ho qala ka bo eona
+- Ctrl+Space-to-toggle ka modifier+key matching; ho tšoara senotlolo ha ho hlakole, 'me Plain Space ha e amehe
+- Ho qaleha / ho emisa matšoao a molumo a hlahisitsoeng ka khoutu (ha ho na thepa e hlokahalang); khutso ea matšoao a puo feela ha e kenngoe
+- Enjene ea kamehla e fetotsoe ho SenseVoice (e potlakileng le e nepahetseng haholoanyane ho CPU, matšoao a puo a hahelletsoeng); mehlala le protocol ha li angoe
+- Mookameli o hlahloba mong le e 4 s: tshebetso sefate bophelo bo botle, BrokenPipe, koung 6016, mabapi boemo, 'me restarts ea hlōlehileng ho phetha karolo
+- Bana ba qalang ka CREATE_NO_WINDOW (ha ho na lifensetere tse ntšo tsa console); VBS e patiloeng ea ho qala le boikhethelo bo ikemetseng
 
 ## Qala ka Potlako
 
-E khothalletsoa: jarolla [pakete e feletseng le mohlala, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), ntša ka ntle ho drive ea tsamaiso 'me u tsamaise `启动语音输入.bat`.
-Tobetsa **Ctrl+Space** sebakeng leha e le sefe sa ho kena ho qala ho rekota, ebe u tobetsa hape ho kenya mongolo.
-Patch ea letsoho: ntša v2.6 ea semmuso client.zip / server.zip le mohlala oa SenseVoice, matha `git apply patch.diff` motso (kapa kopitsa `overlay/`), ebe u kopitsa ZTF2Z ho kenya motso.
+E khothalletsoa: jarolla [sephutheloana se felletseng le mohlala, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), ntša kantle ho drive ea sistimi ebe u tsamaisa `启动语音输入.bat`.
+Tlanya **Ctrl+Space** sebakeng leha e le sefe sa ho kenya ho qala ho rekota, ebe u tobetsa hape ho kenya mongolo.
+Ho lokisa ka letsoho: ntša semmuso v2.6 client.zip / server.zip le SenseVoice ea mohlala, tsamaisa `git apply patch.diff` motso (kapa kopitsa `overlay/`), ebe u kopitsa ZPT2Z ho motso oa ho kenya.
 Tsela ea mohlala: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Litlhoko
 
-Windows e nang le v2.6 ea semmuso client / server plus SenseVoice-Small-ONNX model (~ 414 MB, e jarollotsoeng ho tsoa liphatlalatsong tse ka holimo, ha e kenyelelitsoe mona).
+Windows e nang le v2.6 ea semmuso ea bareki / seva hammoho le SenseVoice-Small-ONNX mohlala (~ 414 MB, e jarollotsoeng ho tsoa liphatlalatsong tse holimo, ha e kenyelelitsoe mona).
 
 ## Litokomane
 
-- Mefuta le li-executables ha li na repo ena ⁇ feela liphutheloana tsa mohloli le li-scripts (likhoeli tse 'maloa tsa KB).
-- Upstream upgrades overwrite liphetoho overlay le hloka ho re-patching; Ctrl+Space e bolokiloe, reappear e ka `config_client.py` shortcuts (mohlala, F9, Alt+Q).
+- Mefuta le li-executables ha li teng ka har'a repo ena ⁇ ke li - patch tsa mohloli feela le li - script (tse seng kae tse mashome a KB).
+- Upstream upgrades overwrite overlay changes and require re-patching; Ctrl+Space is reserved, remap it in `config_client.py` shortcuts (e.g. F9, Alt+Q).
 
 ## Laesense & Likoloto
 
-Upstream HaujetZhao/CapsWriter-Offline ke MIT; li-patch le li-script mona le tsona ke MIT ⁇ bona README.md.
+Upstream HaujetZhao/CapsWriter-Offline ke MIT; li-patch le mangolo mona le 'ona ke MIT ⁇ bona README.md.
 
 ---
 

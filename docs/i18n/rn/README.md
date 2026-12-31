@@ -2,35 +2,35 @@
 
 # CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle)
 
-Iterambere ry'umufasha w'umushikiranganji hamwe n'ibikoresho vyo guhagarikira Windows/auto-start vya HaujetZhao/CapsWriter-Offline v2.6.
+Ikosa ry'umukozi w'imashini hamwe n'inyandiko z'ubugenzuzi bwa Windows/gutangura kw'imashine ku vyerekeye HaujetZhao/CapsWriter-Offline v2.6. Isubiriza hold-CapsLock-to-talk na Ctrl+Space, ikongera igatunganya ingorane zo gutangura gusubiramwo, amadirisha y'ibikoresho, ibimenyetso bibuze n'ibikorwa bitagaruwe.
 
 ## Ibimenyetso
 
-- Ctrl+Agahari-guca mu guhanahana n'ihindagurika ry'ukuri+igikoresho gihuye; guhagarika igikoresho ntibihindura, kandi aho hantu hisanzwe ntihaba hakoreshejwe
-- Amashusho y'amajwi yo gutangura no guhagarika ashingwa mu kode (nta kintu gikenewe); nta gacerere gatangwa gusa n'amatangazo
-- Injini y'ibanze yahindutse SenseVoice (yihuta kandi irimwo amakosa menshi kuri CPU, ikoreshwa ry'ibiharuro vyashizwe mu nzu); amoderi n'ingingo ngenderwako ntibikora
-- Umukozi w'umurongozi araraba uko haciye amasegonda ane: amagara y'igiti c'umushinga, BrokenPipe, port 6016, aho ikorana n'umuhuza, hanyuma agasubiza mu ngiro igice kitari cifashe neza
-- Abana batanguye gukoresha CREATE_NO_WINDOW (nta madirisha y'igikoresho c'amabara atukura); VBS yo gutangura yihishe n'iyo gutangura itangura
+- Ctrl+Space-capa-guhindura hamwe n'umwunganire w'imfunguruzo y'ukuri; guhagarika urufunguzo ntibihindura, kandi umwanya usanzwe nta ngaruka ugira
+- Amajwi yo gutanguza/guhagarika avurwa mu buryo bw'imvugo (nta bintu bikenewe); nta gacerere k'indongorazina gusa gashobora gushirwa
+- Moteri y'ibisanzwe yahinduwe kuri SenseVoice (yihuta kandi irusha kugenzura neza CPU, indongorazina yubatswe); imiterere n'amabwirizwa ntakibazo
+- Umuhagarikizi aragenzura buri masegonda 4: ubuzima bw'igiti c'ingendo, BrokenPipe, port 6016, uko ihuzwa, hanyuma agasubira gutangura igice kitagenze neza
+- Abana batanguzwa na CREATE_NO_WINDOW (nta madirisha y'umukara ya console); VBS yihishe gutangura no gutangura kwihitiramwo
 
 ## Gutangura ningoga
 
-Inama: nuce uronka [urupapuro rwuzuye rufise imodero, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), uce urukura hanze y'igicapo c'urutonde maze ukoreshe `启动语音输入.bat`.
-Fyonda **Ctrl+Space** mu kibanza ico ari co cose c'insiguro kugira utangure kwandika, uce usubira ku mfurakazi kugira ngo winjize icanditswe.
-Gushiraho icandikano: nuce ukuraho v2.6 client.zip / server.zip n'umuduga SenseVoice, ugende `git apply patch.diff` mu musoko (canke uharure `overlay/`), hanyuma ucike kuri `scripts/` mu musokoro wo kwinjiza.
-Inzira y'urugero: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+Inama: kura [igiteramo cose hamwe n'imashini, 553 MB] https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), ukure hanze ya drive y'igisata maze utanguze `启动语音输入.bat`.
+Fyonda **Ctrl+Space** mu kibanza ico ari co cose co kwinjiza kugira ngo utangure gufata amajwi, hanyuma wongere ufyonde kugira ngo ushiremwo igisomwa.
+Gukurikiza urutonde rw'ibikoresho: gukuraho client.zip / server.zip na SenseVoice, ukoresha `git apply patch.diff` mu mizi (canke ukore kopi ya `overlay/`), hanyuma ukore kopi y'iyo `scripts/` ku mizi yo kwinjiza.
+Inzira y'igishushanyo: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Ibisabwa
 
-Windows ifise client/server v2.6 yemewe hamwe na SenseVoice-Small-ONNX (~ 414 MB, yakurikiwe kuva mu mpapuro z'imbere y'aho, ntiyirimwo ngaha).
+Windows n'ivyavugiwe na v2.6 client/server plus SenseVoice-Small-ONNX model (~414 MB, yavuye mu zindi mpinduro za mbere, ntiyishirwa aha).
 
 ## Amanota
 
-- Imoderi n'ibikoresho vy'ubuhinga bwo gushinga amategeko si vyo biri muri ico repo ⁇ gusa ama patches y'isôko be n'ivyandikano (bimwe mu mirongo ibiri vya KB).
-- Amavugurura yo imbere y'igihe aratuma amahinduka ahinduka mu gisata c'amabwirizwa agirwa ku buryo ataco aba akenewe; Ctrl+Space irazigamwa, uyisubiremwo mu nzira zihanitse `config_client.py` (nk'akarorero F9, Alt+Q).
+- Imigwi n'ibikoresho bitunganijwe ntibiri muri iyi repo ⁇ gusa impapuro z'inyanduruko n'ivyandikano (ibice bikeyi vy'amagarama).
+- Ibikorwa vyo kwongereza ubuhinga bwo kurengera birasubiramwo impinduka z'inyongera kandi bisaba gusubiriza; Ctrl+Space irabitswe, ihindure mu nzira ngufi `config_client.py` (nk'akarorero F9, Alt+Q).
 
 ## Urutonde rw'ibitabu vy'umutsindo
 
-HaujetZhao/CapsWriter-Offline ni MIT; patches na scripts hano navyo nyene ni MIT ⁇ raba README.md.
+HaujetZhao/CapsWriter-Offline ni MIT; impapuro n'inyandiko ngaha na zo nyene ni MIT ⁇ raba README.md.
 
 ---
 

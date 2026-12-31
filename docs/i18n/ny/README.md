@@ -2,35 +2,35 @@
 
 # CapsWriter-Offline Chinese Enhanced Edition (Ctrl+Space toggle)
 
-kasitomala gwero patch kuphatikiza Mawindo woyang'anira / autostart script kwa HaujetZhao/CapsWriter-Offline v2.6. m'malo chikhomo-CapsLock-to-talk ndi Ctrl + Space kusinthana, ndipo kukonza kuyambiranso zolakwa, mawindo konsoli, zizindikiro akusowa ndi ndondomeko osachiritsidwa.
+Ndondomeko ya kasitomala ndi mawindo a Windows supervisor / autostart kwa HaujetZhao / CapsWriter-Offline v2.6. Amalowetsa hold-CapsLock-to-talk ndi Ctrl + Space toggle, ndikukonzanso zolephera zoyambiranso, mawindo otonthoza, zizindikiro zosapezeka komanso njira zomwe sizinapezeke.
 
 ## Zinthu Zake
 
-- Ctrl+Space press-to-toggle ndi kusintha kwenikweni+kiyi match; kugwira kiyi si kuchotsedwa, ndipo Plain Space sichikhudzidwa
-- Zizindikiro zoyambitsa / kuyimitsidwa zopangidwa ndi code (zosatengera zida); palibe phokoso lokhalo la punctuation lomwe limalowetsedwa
-- Makina osasinthika amasintha ku SenseVoice (mofulumira komanso molondola pa CPU, kusinthasintha kwapamtima); zitsanzo ndi protocol zosawonongeka
-- Woyang'anira amafufuza pa masekondi 4 alionse: mtengo wa ndondomeko, BrokenPipe, doko 6016, kugwirizana kwa boma, ndi kuyambiranso mbali zosalongosoka
-- Ana oyamba ndi CREATE_NO_WINDOW (palibe mawindo akuda); VBS yobisika yoyambira ndi boot yoyenera kuyambitsa
+- Ctrl+Space press-to-toggle with real modifier+key matching; holding the key does not cancel, and plain Space is unaffected
+- Synthesized kuyamba / kusiya Audio zizindikiro kwaiye mu code (palibe chuma chofunika); punctuation-okha chete si anaikapo
+- injini kusakhulupirika kusinthidwa kwa SenseVoice (mofulumira ndi zolondola pa CPU, anamanga-mu punctuation); zitsanzo ndi protocol osasokonezedwa
+- Woyang'anira amafufuza 4 aliyense s: ndondomeko mtengo thanzi, BrokenPipe, doko 6016, kugwirizana boma, ndi restarts mbali analephera
+- Ana anapezerapo ndi CREATE_NO_WINDOW (palibe wakuda kutonthoza mawindo); chobisika VBS oyambitsa ndi optional jombo autostart
 
 ## Yambani Mwamsanga
 
-Lankhulani: Koperani [zonse pamodzi ndi chitsanzo, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), kutulutsa kunja kwa dongosolo galimoto ndi kuthamanga `启动语音输入.bat`.
-Dinani **Ctrl+Space** mu gawo lililonse kulowa kuyamba kujambula, ndiye dinani kachiwiri kulowetsa lemba.
-Chotsani pamanja: chotsani v2.6 yovomerezeka client.zip / server.zip ndi chitsanzo cha SenseVoice, yambani `git apply patch.diff` mu mizu (kapena lembani `overlay/`), kenako lembani ZTF2Z ku mizu yoyikapo.
+Analimbikitsa: download [zonse phukusi ndi chitsanzo, 553 MB] ((https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip), wachotsa kunja dongosolo pagalimoto ndi kuthamanga `启动语音输入.bat`.
+Dinani **Ctrl+Space** m'munda uliwonse wa zolowetsa kuti muyambe kujambula, kenaka dinani kachiwiri kuti muike mawuwo.
+Buku chigamba: kuchotsa boma v2.6 client.zip / server.zip ndi SenseVoice chitsanzo, kuthamanga `git apply patch.diff` muzu (kapena kukopera `overlay/`), ndiye kukopera ZPT2Z ku kukhazikitsa muzu.
 Njira ya chitsanzo: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Zofunika
 
-Mawindo ndi v2.6 boma kasitomala / seva kuphatikiza SenseVoice-Small-ONNX chitsanzo (~ 414 MB, dawunilodi kuchokera upstream Mabaibulo, si anaphatikizidwa pano).
+Mawindo ndi boma v2.6 kasitomala / Seva kuphatikiza SenseVoice-Small-ONNX chitsanzo (~ 414 MB, dawunilodi kuchokera kumtunda kutulutsidwa, osati m'gulu pano).
 
 ## Zosonyeza
 
-- Zitsanzo ndi executables si mu repo ⁇ kokha gwero mapikisidwe ndi script (makumi angapo KB).
-- Upstream zosintha overwrite kusintha pa overlay ndi amafuna re-patching; Ctrl+Space ali kusungidwa, remap izo mu `config_client.py` njira zazifupi (mwachitsanzo F9, Alt+Q).
+- Zitsanzo ndi executables si mu repo izi ⁇ gwero okha yamawangamawanga ndi zolemba (mazana angapo KB).
+- Upstream kukweza overwrite kusintha overlay ndi amafuna re-patching; Ctrl + Space ali osungidwa, remap mu `config_client.py` shortcuts (mwachitsanzo F9, Alt + Q).
 
 ## Chilolezo & Zopatsidwa
 
-Pamwamba pa HaujetZhao/CapsWriter-Offline ndi MIT; mapikisiki ndi ma script pano ali MIT ⁇ onani README.md.
+Upstream HaujetZhao / CapsWriter-Offline ndi MIT; Zojambula ndi zolemba pano ndizonso MIT ⁇ onani README.md.
 
 ---
 
