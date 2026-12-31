@@ -1,36 +1,36 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# CapsWriter-Offline Çinçe köpelgen neşir (Ctrl+Space toggle)
+# CapsWriter-Offline Çin Geliştirilmiş Sıralamasy (Ctrl+Space toggle)
 
-HaujetZhao/CapsWriter-Offline v2.6 üçin mysalçynyň özbaşdak başlatma ýüküsi we Windows serkerdesiniň / otomatik başlanyş skriptleri.
+HaujetZhao/CapsWriter-Offline v2.6 üçin Klient çeşme täzedi plus Windows gözegçi/awtostart skriptleri. hold-CapsLock-to-talk bilen Ctrl+Space geçirişini çalşyrýar we başdan geçirmek hatalaryny, konsol äpişgelerini, ýitirilýän nyşanlary we dikeldilmedik prosesi düzedýär.
 
 ## Öňki aýratynlyklar
 
-- Ctrl+Space-iň düýbüni üýtgetýän + açaryň deňleşmegi bilen basyp-düşürip; açary saklamak ýatyrmaýar, we ýönekeý ýer täsir etmeýär
-- Kodda döredilen süntetik başlanma/tökme ses görkezmeleri (geýnişleri gerek däl); diňe nyşanlama bilen gürlemäge rugsat berilmeýär
-- Default motor SenseVoice (CPUda tiz we has dogry, gurluşykly nyşanlama); modelleri we protokollar täsirsiz
-- Serkerde her 4 s: iş agajynyň saglygy, BrokenPipe, port 6016-i barlaýar we ýitgi bölümi ýene-de başlaýar
-- Çagalar CREATE_NO_WINDOW (kara konsol penjireleri ýok) bilen başlandy; gizlin VBS başlanmagy we saýlap-seçen boot avtomatik başlanmagy
+- Ctrl+Space çap-to-toggle with real modifier+key matching; açaryñ saklanmagy ýatyrylmaýar, we plain Space täsir edilmeýär
+- Kodda döredilen sintetik başlamak/durmak sesli nyşanlar (hassasy gerek däl); kesgitlemede diňe dymyk goýulmaýar
+- Öň bellenen modely SenseVoice'a geçirilýär (CPU-da çalt we has anyk, daşyny işleme kesgitlemesi); modeller we protokol üýtgedilmedi
+- Gözegçi her 4s seredýär: prosesi agajynyň saglygy, BrokenPipe, port 6016, baglanyş haly we hata batan bölegi gaýtadan başlaýar
+- Çagalar CREATE_NO_WINDOW bilen başlanyldy (qara konsol äpişgeleri ýok); gizlin VBS başlatma we meýilnamasyz öndürme awtostart
 
 ## Tizden başlamak
 
-Önerilýän: [toý paket bilen nusga, 553 MB](https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip]ny indirip, sistemanyň sürüjüsinden daşary çykaryp, `启动语音输入.bat`-ni işletip geç.
-Kaydany başlamak üçin **Ctrl+Space** diýen her bir girdeji meýdança basyň, soňra metni eklemek üçin ýene basyň.
-El ýükü: resmi v2.6 client.zip / server.zip we SenseVoice modeliny çykaryp, `git apply patch.diff` köki bilen (Ýakynda `overlay/` nusgasyny) alyp, `scripts/`-ni installasiýa köki bilen nusgasyna al.
-Model ýolu: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
+Önerilen: https://github.com/ZTOLH/CapsWriter-Offline-zh/releases/download/v2.6.1-zh/CapsWriter-Offline-zh-win64-full-v2.6.1.zip nusgasy bilen [tälim paketini, 553 MB] ýükle we ondan çykaryp `启动语音输入.bat`-i başla.
+Çykgytlama başlamak üçin islendik girit meýdançasynda **Ctrl+Space** düymesini basyň, soňra metin eklemek üçin ýene bir gezek basyň.
+Elýeterli düzediş: resmi v2.6 client.zip / server.zip we SenseVoice nusgasyny çykar, `git apply patch.diff`-i kökde işlet (ýa-da `overlay/`-i nusgala), soňra `scripts/`-i gurluşyk köki bilen nusgala.
+nusga ýoly: `server/CapsWriter-Offline/models/SenseVoice-Small/Sensevoice-Small-ONNX/`.
 
 ## Çykgytlar
 
-Windows resmi v2.6 klient/server + SenseVoice-Small-ONNX modeli bilen (~414 MB, öňki serişdelerden alynýar, bu ýerde goşulmaýar).
+Resmi v2.6 klient/serwer bilen Windows we SenseVoice-Kiçi-ONNX modeli (~414 MB, ýokarky çykarylanlardan alyndy, bu ýerde ulanylmady).
 
 ## Ýapyklamalar
 
-- Modeldeler we ýerine ýetirilýän zatlar bu repo ⁇ diňe esbaplar we skriptler (birnäçe düzinä KB) bar.
-- Öňki modernizalar üstüni örtme üýtgeşiklerini ýazýar we ýene-de ýapyşmagy talap edýär; Ctrl+Space saklanýar, ony `config_client.py` gysga ýollarda (my, F9, Alt+Q) gaýta-ýapa alyň.
+- &amp; quot; % s &amp;quot; faýly açylyp başarmady çünki ol faýly gaýd etmek üçin ulanylmaýar.
+- Ýokary derejä geçirilýän täzeden bejergiler üst üsti üýtgeşleri ýazýar we täzeden düzeltmegi talap edýär; Ctrl+Space saklanýar, `config_client.py` gysga ýolagynda (meselem F9, Alt+Q) gaýtadan ýerleşdir.
 
 ## Lisans we kreditler
 
-HaujetZhao/CapsWriter-Offline MIT; bu ýerde ýapyklamalar we skriptler hem MIT ⁇ gör README.md
+Upstream HaujetZhao/CapsWriter-Offline MIT; ýapgytlar we skriptler hem MIT ⁇ README.md seret.
 
 ---
 
